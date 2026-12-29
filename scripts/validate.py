@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate data/species.json, regenerate data/species.csv, and check pairwise compatibility."""
+"""Validate species, compatibility rules, and UK DWI water-hardness datasets; regenerate CSVs."""
 
 import csv
 import json
@@ -10,8 +10,10 @@ ROOT = Path(__file__).resolve().parent.parent
 SPECIES_JSON = ROOT / "data" / "species.json"
 SPECIES_CSV = ROOT / "data" / "species.csv"
 RULES_JSON = ROOT / "data" / "compatibility-rules.json"
+HARDNESS_JSON = ROOT / "data" / "uk-water-hardness.json"
+HARDNESS_CSV = ROOT / "data" / "uk-water-hardness.csv"
 
-CSV_COLUMNS = [
+SPECIES_COLUMNS = [
     "id",
     "common_name",
     "scientific_name",
@@ -30,11 +32,34 @@ CSV_COLUMNS = [
     "betta_cohabitation_note",
 ]
 
+HARDNESS_COLUMNS = [
+    "band_id",
+    "dwi_label",
+    "caco3_mg_l_min",
+    "caco3_mg_l_max",
+    "dgh_min",
+    "dgh_max",
+    "compatible_species_count",
+    "compatible_species_ids",
+    "aquarium_notes",
+]
+
 
 def load_data():
     species = json.loads(SPECIES_JSON.read_text(encoding="utf-8"))
     rules = json.loads(RULES_JSON.read_text(encoding="utf-8"))
-    return species, rules
+    hardness = json.loads(HARDNESS_JSON.read_text(encoding="utf-8"))
+    return species, rules, hardness
+
+
+def species_for_dgh(species, dgh_min, dgh_max):
+    """Return species whose documented °dGH range overlaps [dgh_min, dgh_max]."""
+    upper = dgh_max if dgh_max is not None else 40.0
+    matched = []
+    for row in species:
+        if row["hardness_dgh_max"] >= dgh_min and row["hardness_dgh_min"] <= upper:
+            matched.append(row["id"])
+    return matched
 
 
 def check_pair(a, b, rules):
@@ -82,20 +107,37 @@ def check_pair(a, b, rules):
     return verdict, reasons
 
 
-def write_csv(species):
+def write_csvs(species, hardness):
     with SPECIES_CSV.open("w", encoding="utf-8", newline="") as handle:
-        writer = csv.DictWriter(handle, fieldnames=CSV_COLUMNS, extrasaction="ignore")
+        writer = csv.DictWriter(handle, fieldnames=SPECIES_COLUMNS, extrasaction="ignore")
         writer.writeheader()
         for row in species:
             writer.writerow(row)
 
+    with HARDNESS_CSV.open("w", encoding="utf-8", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=HARDNESS_COLUMNS)
+        writer.writeheader()
+        for band in hardness["dwi_hardness_bands"]:
+            matched = species_for_dgh(species, band["dgh_min"], band["dgh_max"])
+            writer.writerow({
+                "band_id": band["band_id"],
+                "dwi_label": band["dwi_label"],
+                "caco3_mg_l_min": band["caco3_mg_l_min"],
+                "caco3_mg_l_max": "" if band["caco3_mg_l_max"] is None else band["caco3_mg_l_max"],
+                "dgh_min": band["dgh_min"],
+                "dgh_max": "" if band["dgh_max"] is None else band["dgh_max"],
+                "compatible_species_count": len(matched),
+                "compatible_species_ids": ";".join(matched),
+                "aquarium_notes": band["aquarium_notes"],
+            })
+
 
 def validate():
-    species, rules = load_data()
+    species, rules, hardness = load_data()
     assert len(species) == 22, f"Expected 22 species, got {len(species)}"
     seen_ids = set()
     for row in species:
-        for col in CSV_COLUMNS:
+        for col in SPECIES_COLUMNS:
             assert col in row, f"Missing column {col} in {row.get('id')}"
         assert row["id"] not in seen_ids, f"Duplicate id: {row['id']}"
         seen_ids.add(row["id"])
@@ -105,21 +147,46 @@ def validate():
         assert row["adult_size_cm"] > 0 and row["min_tank_litres"] >= 20
         assert row["temperament"] in {"peaceful", "semi-aggressive", "aggressive"}
 
+    # Validate DWI hardness bands & exact CaCO3 -> dGH conversions
+    factor = hardness["conversion_factor_mg_per_l_caco3_per_dgh"]
+    bands = hardness["dwi_hardness_bands"]
+    assert len(bands) == 5, f"Expected 5 official DWI bands, got {len(bands)}"
+    for band in bands:
+        expected_min = round(band["caco3_mg_l_min"] / factor, 1)
+        assert abs(band["dgh_min"] - expected_min) <= 0.1, f"Bad dgh_min on {band['band_id']}"
+        if band["caco3_mg_l_max"] is not None:
+            expected_max = round(band["caco3_mg_l_max"] / factor, 1)
+            assert abs(band["dgh_max"] - expected_max) <= 0.1, f"Bad dgh_max on {band['band_id']}"
+    assert len(hardness["uk_water_suppliers"]) == 14
+
     by_id = {row["id"]: row for row in species}
     v_betta, _ = check_pair(by_id["betta"], by_id["betta"], rules)
-    assert v_betta == "avoid", f"Two male bettas must be avoid, got {v_betta}"
+    assert v_betta == "avoid"
     v_angelfish_chili, _ = check_pair(by_id["angelfish"], by_id["chili-rasbora"], rules)
-    assert v_angelfish_chili == "avoid", f"Angelfish + Chili Rasbora must be avoid, got {v_angelfish_chili}"
+    assert v_angelfish_chili == "avoid"
     v_neon_harlequin, _ = check_pair(by_id["neon-tetra"], by_id["harlequin-rasbora"], rules)
-    assert v_neon_harlequin == "good", f"Neon Tetra + Harlequin Rasbora must be good, got {v_neon_harlequin}"
+    assert v_neon_harlequin == "good"
 
-    write_csv(species)
-    print(f"OK: validated {len(species)} species, wrote {SPECIES_CSV.name}, and passed pairwise compatibility checks.")
+    # Deterministic check: Chili Rasbora (1-5 dGH) must NOT match Very hard (>16.8 dGH); Molly (12-30 dGH) MUST match Very hard
+    very_hard_ids = species_for_dgh(species, 16.8, None)
+    assert "chili-rasbora" not in very_hard_ids
+    assert "molly" in very_hard_ids and "platy" in very_hard_ids
+
+    write_csvs(species, hardness)
+    print(
+        f"OK: validated {len(species)} species, {len(bands)} DWI hardness bands, "
+        f"{len(hardness['uk_water_suppliers'])} UK water suppliers; wrote {SPECIES_CSV.name} & {HARDNESS_CSV.name}."
+    )
 
 
 def main():
+    species, rules, hardness = load_data()
+    if len(sys.argv) == 3 and sys.argv[1] == "--hardness":
+        dgh = float(sys.argv[2])
+        matches = [r["id"] for r in species if r["hardness_dgh_min"] <= dgh <= r["hardness_dgh_max"]]
+        print(json.dumps({"measured_dgh": dgh, "matching_species_count": len(matches), "species_ids": matches}, indent=2))
+        return
     if len(sys.argv) == 3:
-        species, rules = load_data()
         by_id = {row["id"]: row for row in species}
         a_id, b_id = sys.argv[1], sys.argv[2]
         if a_id not in by_id or b_id not in by_id:

@@ -1,6 +1,6 @@
-# UK Freshwater Aquarium Fish Compatibility & Water Parameter Dataset
+# UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset (`v1.1.0`)
 
-An open-source, MIT-licensed reference dataset of **22 commonly kept UK freshwater aquarium fish and shrimp species**, covering verified scientific names, temperature (`°C`), pH, general hardness (`°dGH`), adult size (`cm`), minimum tank volume (`litres`), minimum social group sizes, relative bioload factors, and same-species / pairwise compatibility rules.
+An open-source, MIT-licensed reference dataset of **22 commonly kept UK freshwater aquarium fish and shrimp species** paired with the **official UK Drinking Water Inspectorate (DWI) water-hardness classification (`mg/L CaCO3` → `°dGH`)** and **14 UK water-company quality lookup routes**.
 
 Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co.uk/) (Tropical Fish Co Ltd, Companies House `17470687`) — an online-only UK freshwater tropical fish retailer delivering to eligible UK postcodes via a licensed live-animal courier with a live arrival guarantee.
 
@@ -9,10 +9,10 @@ Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co
 ## Why This Dataset Exists
 
 UK aquarium keepers frequently run into two recurring problems when planning a community tank:
-1. **Unit and tap-water confusion:** Most online care sheets quote US gallons and omit water hardness (`°dGH`), even though UK regional tap water ranges from very soft Scottish/Welsh supplies (`1–4 °dGH`) to very hard chalk-aquifer water across southern and eastern England (`14–22+ °dGH`).
+1. **Unit and tap-water confusion:** Most online care sheets quote US gallons and omit water hardness (`°dGH`), even though UK tap water spans the full Drinking Water Inspectorate scale from Soft upland water (`<= 100 mg/L CaCO3`, `<= 5.6 °dGH`) to Very hard chalk-aquifer supplies (`> 300 mg/L CaCO3`, `> 16.8 °dGH`).
 2. **Gross volume vs. usable space and adult social groups:** Treating a tank's advertised label (`30L` or `60L`) as a simple fish-count formula ignores substrate displacement, horizontal swimming length, and minimum shoaling group sizes (`6+` for most tetras, rasboras, and *Corydoras*).
 
-This repository provides machine-readable **JSON** and **CSV** tables plus a zero-dependency Python compatibility validator so hobbyists, club volunteers, educators, and aquarium software developers can reuse verified metric parameters freely under the MIT License.
+This repository provides machine-readable **JSON** and **CSV** tables plus a zero-dependency Python validator so hobbyists, club volunteers, educators, and aquarium software developers can reuse verified metric parameters freely under the MIT License.
 
 ---
 
@@ -22,9 +22,27 @@ This repository provides machine-readable **JSON** and **CSV** tables plus a zer
 |---|---|
 | [`data/species.json`](data/species.json) | Structured JSON array of 22 UK freshwater species with metric ranges, bioload factors, and *Betta splendens* cohabitation notes. |
 | [`data/species.csv`](data/species.csv) | Flat UTF-8 CSV mirror of `species.json` for spreadsheets, R, pandas, and SQLite. |
+| [`data/uk-water-hardness.json`](data/uk-water-hardness.json) | Official UK DWI 5-band hardness scale (`mg/L CaCO3` & exact `°dGH` conversions via `17.848`) + 14 UK regional water-company lookup URLs. |
+| [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
 | [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, size ratio, temperament) and OATA/RSPCA-aligned same-species rules. |
-| [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, and CLI pairwise compatibility checker. |
-| [`CITATION.cff`](CITATION.cff) | Standard software/dataset citation metadata. |
+| [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
+| [`CITATION.cff`](CITATION.cff) | Standard software/dataset citation metadata (`v1.1.0`). |
+
+---
+
+## Official UK Water Hardness Bands (DWI Scale → Aquarium `°dGH`)
+
+Source: [Drinking Water Inspectorate — Water Hardness / Hard Water](https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/) (`1 °dGH = 17.848 mg/L CaCO3`). *Important:* Regional maps show typical supply character only — always confirm your local supply via [Water UK](https://www.water.org.uk/customers/find-your-supplier) and test tap water at your actual property before stocking.
+
+| DWI Classification | Official `mg/L CaCO3` | Aquarium `°dGH` | Typical UK Geology / Supply Context |
+|---|---|---|---|
+| **Soft** | up to `100` | `0.0 – 5.6` | Granite, slate, upland moorland (much of Scotland, Wales, NI, Cornwall/Devon, parts of North West) |
+| **Slightly hard** | `100 – 150` | `5.6 – 8.4` | Mixed catchments; broad overlap for common community tetras, rasboras, Bettas, Corydoras & shrimp |
+| **Moderately hard** | `150 – 200` | `8.4 – 11.2` | Transitional supplies across parts of Midlands, Yorkshire & South West |
+| **Hard** | `200 – 300` | `11.2 – 16.8` | Limestone & chalk aquifers across Southern, Central & Eastern England; naturally suits livebearers |
+| **Very hard** | `> 300` | `> 16.8` | Chalk aquifers (parts of London, Kent, Sussex, East Anglia, Lincolnshire); ideal for Platies, Mollies, Swordtails & Guppies |
+
+See [`data/uk-water-hardness.json`](data/uk-water-hardness.json) for direct postcode quality-report URLs across all 14 major UK water suppliers.
 
 ---
 
@@ -59,26 +77,26 @@ This repository provides machine-readable **JSON** and **CSV** tables plus a zer
 
 ## Practical UK Tank Planning & Betta Compatibility Notes
 
-- **30-Litre Nano Tanks (~24–26 L usable water):** Best treated as a single-species or solo setup — such as one male *Betta splendens*, a *Neocaridina* shrimp colony, or a soft-water *Boraras brigittae* group in a mature planted tank. Standard active community shoalers need longer horizontal swim paths. Full UK guide: [Best Fish for a 30-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank).
-- **60-Litre Starter Community Tanks (~50–54 L usable water, typically 60 × 30 cm):** First viable footprint for a modest community pairing one mid-water school (e.g. *Trigonostigma heteromorpha* or *Paracheirodon innesi*) with compatible substrate dwellers matched to local tap-water hardness. Full UK guide: [Best Fish for a 60-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank).
-- **Betta (*Betta splendens*) Cohabitation Rules:** Both OATA and the RSPCA warn against housing two male Bettas together — keep strictly one male per aquarium. Avoid fin-nipping fish, other labyrinth species (gouramis), and brightly coloured long-finned male guppies. Detailed UK compatibility guide: [Betta Fish Tank Mates UK](https://tropicalfishco.co.uk/betta-fish-tank-mates-uk) and [UK Betta Fish Range](https://tropicalfishco.co.uk/shop/betta).
+- **30-Litre Nano Tanks (~24–26 L usable water):** Best treated as a single-species or solo setup — such as one male *Betta splendens*, a *Neocaridina* shrimp colony, or a soft-water *Boraras brigittae* group in a mature planted tank. Full UK guide: [Best Fish for a 30-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank).
+- **60-Litre Starter Community Tanks (~50–54 L usable water, typically 60 × 30 cm):** First viable footprint for a modest community pairing one mid-water school with compatible substrate dwellers matched to local tap-water hardness. Full UK guide: [Best Fish for a 60-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank).
+- **Betta (*Betta splendens*) Cohabitation Rules:** Both OATA and the RSPCA warn against housing two male Bettas together — keep strictly one male per aquarium. Detailed UK compatibility guide: [Betta Fish Tank Mates UK](https://tropicalfishco.co.uk/betta-fish-tank-mates-uk) and [UK Betta Fish Range](https://tropicalfishco.co.uk/shop/betta).
 
 ---
 
 ## Quick Usage (Python 3.9+)
 
-Validate the dataset and regenerate `data/species.csv`:
+Validate all datasets and regenerate both CSV mirrors:
 
 ```bash
 python3 scripts/validate.py
 ```
 
-Check pairwise compatibility between any two species IDs:
+Filter species matching your measured local tap-water hardness (`°dGH`), or check pairwise compatibility:
 
 ```bash
+python3 scripts/validate.py --hardness 15
 python3 scripts/validate.py betta harlequin-rasbora
 python3 scripts/validate.py betta betta
-python3 scripts/validate.py neon-tetra harlequin-rasbora
 ```
 
 ---

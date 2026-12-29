@@ -1,0 +1,155 @@
+{
+  "schema_version": "1.1.0",
+  "source_authority": "Drinking Water Inspectorate (DWI), England & Wales — Water Hardness / Hard Water (https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/) and Water UK supplier lookup (https://www.water.org.uk/customers/find-your-supplier).",
+  "conversion_factor_mg_per_l_caco3_per_dgh": 17.848,
+  "conversion_factor_mg_per_l_caco3_per_clarke": 14.254,
+  "conversion_factor_mg_per_l_caco3_per_mmol": 100.09,
+  "local_verification_notice": "Regional UK maps and geology notes indicate typical supply character only. Aquarists must check their current water-company postcode report and test tap water at the actual property before choosing or adjusting chemistry for freshwater fish. Drinking-water classifications are not fish-care targets.",
+  "dwi_hardness_bands": [
+    {
+      "band_id": "soft",
+      "dwi_label": "Soft",
+      "caco3_mg_l_min": 0,
+      "caco3_mg_l_max": 100,
+      "dgh_min": 0.0,
+      "dgh_max": 5.6,
+      "aquarium_notes": "Typical of granite, slate, and upland moorland catchments (much of Scotland, Wales, Northern Ireland, Cornwall/Devon, and parts of the North West). Favours soft-water tetras, rasboras, dwarf South American cichlids, and Kuhli loaches; monitor KH/pH stability carefully."
+    },
+    {
+      "band_id": "slightly-hard",
+      "dwi_label": "Slightly hard",
+      "caco3_mg_l_min": 100,
+      "caco3_mg_l_max": 150,
+      "dgh_min": 5.6,
+      "dgh_max": 8.4,
+      "aquarium_notes": "Broad community overlap band across mixed UK catchments. Covers most common community tetras, rasboras, Bettas, Corydoras, and dwarf shrimp without chemical remineralisation."
+    },
+    {
+      "band_id": "moderately-hard",
+      "dwi_label": "Moderately hard",
+      "caco3_mg_l_min": 150,
+      "caco3_mg_l_max": 200,
+      "dgh_min": 8.4,
+      "dgh_max": 11.2,
+      "aquarium_notes": "Common transitional UK supply (Midlands, parts of Yorkshire and the South West). Well suited to Bettas, Harlequin Rasboras, Guppies, Platies, Bristlenose Plecos, and Neocaridina shrimp."
+    },
+    {
+      "band_id": "hard",
+      "dwi_label": "Hard",
+      "caco3_mg_l_min": 200,
+      "caco3_mg_l_max": 300,
+      "dgh_min": 11.2,
+      "dgh_max": 16.8,
+      "aquarium_notes": "Typical of limestone and chalk aquifers across large parts of Southern, Central, and Eastern England. Naturally suits hard-water livebearers (Guppies, Platies, Mollies, Swordtails) and adaptable catfish; very soft-water species (e.g. Chili Rasbora, German Blue Ram) require water-matching checks."
+    },
+    {
+      "band_id": "very-hard",
+      "dwi_label": "Very hard",
+      "caco3_mg_l_min": 300,
+      "caco3_mg_l_max": null,
+      "dgh_min": 16.8,
+      "dgh_max": null,
+      "aquarium_notes": "Chalk-aquifer supplies across parts of London, Kent, Sussex, East Anglia, and Lincolnshire. Ideal for livebearers (Platies, Mollies, Swordtails, Guppies) and hard-water setups; soft-water blackwater species generally need measured RO blending rather than blind pH chemicals."
+    }
+  ],
+  "uk_water_suppliers": [
+    {
+      "supplier_id": "scottish-water",
+      "name": "Scottish Water",
+      "region": "Scotland",
+      "typical_dwi_profile": "Predominantly Soft (local pockets Slightly to Moderately hard)",
+      "quality_lookup_url": "https://www.scottishwater.co.uk/your-home/your-water/water-quality"
+    },
+    {
+      "supplier_id": "welsh-water",
+      "name": "Dwr Cymru Welsh Water",
+      "region": "Most of Wales, Herefordshire, and parts of Deeside & Cheshire",
+      "typical_dwi_profile": "Predominantly Soft to Moderately soft (local limestone pockets harder)",
+      "quality_lookup_url": "https://www.dwrcymru.com/en/my-account/water-quality"
+    },
+    {
+      "supplier_id": "ni-water",
+      "name": "NI Water",
+      "region": "Northern Ireland",
+      "typical_dwi_profile": "Predominantly Soft to Slightly hard",
+      "quality_lookup_url": "https://www.niwater.com/water-quality/"
+    },
+    {
+      "supplier_id": "united-utilities",
+      "name": "United Utilities",
+      "region": "North West England (Cumbria, Lancashire, Greater Manchester, Merseyside, Cheshire)",
+      "typical_dwi_profile": "Mostly Soft upland water; local borehole zones Moderately hard to Hard",
+      "quality_lookup_url": "https://www.unitedutilities.com/help-and-support/your-water-supply/your-water/water-hardness/"
+    },
+    {
+      "supplier_id": "northumbrian-water",
+      "name": "Northumbrian Water",
+      "region": "North East England",
+      "typical_dwi_profile": "Soft to Moderately hard (varies by river vs groundwater zone)",
+      "quality_lookup_url": "https://www.nwl.co.uk/services/water/water-quality/"
+    },
+    {
+      "supplier_id": "yorkshire-water",
+      "name": "Yorkshire Water",
+      "region": "Yorkshire & Humber",
+      "typical_dwi_profile": "Mixed: Soft in West/Pennine zones; Moderately hard to Very hard in East/North chalk zones",
+      "quality_lookup_url": "https://www.yorkshirewater.com/your-water/water-hardness/"
+    },
+    {
+      "supplier_id": "severn-trent",
+      "name": "Severn Trent Water",
+      "region": "Midlands & Mid-Wales border",
+      "typical_dwi_profile": "Mixed: Soft Welsh-reservoir supplies (e.g. Birmingham) to Hard/Very hard eastern groundwater zones",
+      "quality_lookup_url": "https://www.stwater.co.uk/my-supply/water-quality/check-my-water-quality/"
+    },
+    {
+      "supplier_id": "south-west-water",
+      "name": "South West Water",
+      "region": "Devon, Cornwall, and parts of Dorset & Somerset",
+      "typical_dwi_profile": "Mostly Soft to Slightly hard (harder near chalk/limestone east)",
+      "quality_lookup_url": "https://www.southwestwater.co.uk/household/your-services/your-water/water-quality"
+    },
+    {
+      "supplier_id": "wessex-water",
+      "name": "Wessex Water",
+      "region": "Bristol, Bath, Somerset, Dorset, Wiltshire",
+      "typical_dwi_profile": "Predominantly Hard to Very hard (chalk/limestone aquifers)",
+      "quality_lookup_url": "https://www.wessexwater.co.uk/your-water/water-quality"
+    },
+    {
+      "supplier_id": "thames-water",
+      "name": "Thames Water",
+      "region": "Greater London & Thames Valley",
+      "typical_dwi_profile": "Predominantly Hard to Very hard",
+      "quality_lookup_url": "https://www.thameswater.co.uk/help/water-and-waste-help/water-quality/check-your-water-quality"
+    },
+    {
+      "supplier_id": "anglian-water",
+      "name": "Anglian Water",
+      "region": "East of England (Norfolk, Suffolk, Essex, Cambridgeshire, Lincolnshire, Northamptonshire)",
+      "typical_dwi_profile": "Predominantly Hard to Very hard",
+      "quality_lookup_url": "https://www.anglianwater.co.uk/help-and-advice/water-care/water-hardness/"
+    },
+    {
+      "supplier_id": "southern-water",
+      "name": "Southern Water",
+      "region": "Kent, Sussex, Hampshire, Isle of Wight",
+      "typical_dwi_profile": "Predominantly Hard to Very hard (chalk aquifers)",
+      "quality_lookup_url": "https://www.southernwater.co.uk/help-and-support/water-quality/water-hardness/"
+    },
+    {
+      "supplier_id": "south-east-water",
+      "name": "South East Water",
+      "region": "Parts of Kent, Sussex, Surrey, Hampshire, Berkshire",
+      "typical_dwi_profile": "Mostly Moderately hard to Very hard",
+      "quality_lookup_url": "https://www.southeastwater.co.uk/my-water-supply/water-quality/water-hardness/"
+    },
+    {
+      "supplier_id": "affinity-water",
+      "name": "Affinity Water",
+      "region": "Hertfordshire, Bedfordshire, Buckinghamshire, Surrey, parts of North/West London & Kent",
+      "typical_dwi_profile": "Predominantly Hard to Very hard",
+      "quality_lookup_url": "https://www.affinitywater.co.uk/my-water/water-quality"
+    }
+  ]
+}
