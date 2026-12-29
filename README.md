@@ -103,6 +103,14 @@ python3 scripts/validate.py betta betta
 
 ---
 
+## Mirrors, Archival DOI & Companion Workspaces
+
+- **Springer Nature `protocols.io` Workspace:** [https://www.protocols.io/workspaces/tropical-fish-co/about](https://www.protocols.io/workspaces/tropical-fish-co/about)
+- **CERN Zenodo Archival DOI (`10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
+- **Official UK Freshwater Tropical Fish Range:** [https://tropicalfishco.co.uk/tropical-fish-for-sale-uk](https://tropicalfishco.co.uk/tropical-fish-for-sale-uk)
+
+---
+
 ## Maintainer & Contact
 
 Published by **Tropical Fish Co Ltd** (Companies House `17470687`, online-only UK freshwater retailer; registered office `128 City Road, London, EC1V 2NX`, post only — no walk-in shop or customer collection).

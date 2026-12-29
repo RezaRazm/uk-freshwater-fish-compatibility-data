@@ -8,6 +8,13 @@ date-released: "2026-12-29"
 license: MIT
 url: "https://tropicalfishco.co.uk/"
 repository-code: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25760252"
+    description: "CERN Zenodo archival release (v1.1.0)"
+  - type: url
+    value: "https://www.protocols.io/workspaces/tropical-fish-co/about"
+    description: "Springer Nature protocols.io public workspace"
 authors:
   - name: "Tropical Fish Co Ltd"
     website: "https://tropicalfishco.co.uk/"
