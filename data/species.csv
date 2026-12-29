@@ -1,0 +1,23 @@
+id,common_name,scientific_name,category,adult_size_cm,min_tank_litres,min_group_size,temp_c_min,temp_c_max,ph_min,ph_max,hardness_dgh_min,hardness_dgh_max,temperament,bioload_factor,betta_cohabitation_note
+neon-tetra,Neon Tetra,Paracheirodon innesi,Tetras,3,60,6,22,26,6.0,7.5,1,10,peaceful,0.5,Needs at least 60L horizontal swimming length; temperature range (22-26 C) sits slightly cooler than a warm 26-28 C Betta setup.
+cardinal-tetra,Cardinal Tetra,Paracheirodon axelrodi,Tetras,5,60,6,23,27,5.5,7.0,1,10,peaceful,0.7,Soft-water shoaler for 60L+ heated tanks; check Betta individual temperament and maintain dense planting.
+ember-tetra,Ember Tetra,Hyphessobrycon amandae,Tetras,2,40,6,23,29,5.5,7.0,1,10,peaceful,0.3,"Warm-water nano tetra (40L+ minimum for a shoal of 6+); subdued size suits peaceful Betta community tanks with planting, though individual Betta temperament still governs safety."
+rummy-nose-tetra,Rummy Nose Tetra,Hemigrammus rhodostomus,Tetras,5,80,6,23,28,5.5,7.0,2,8,peaceful,0.7,Active soft-water swimmer needing 80L+ length; sensitive to unstable water chemistry.
+harlequin-rasbora,Harlequin Rasbora,Trigonostigma heteromorpha,Rasboras,5,60,6,22,27,6.0,7.5,2,15,peaceful,0.7,Widely kept in 60L+ planted communities with peaceful Bettas; overlapping Southeast Asian temperature and pH range.
+chili-rasbora,Chili Rasbora,Boraras brigittae,Rasboras,2,30,8,24,28,4.5,6.5,1,5,peaceful,0.25,"Soft, acidic micro-rasbora suited to species-only 30L nano tanks; very small (2 cm) and risks predation by adult Bettas."
+guppy,Guppy,Poecilia reticulata,Livebearers,4,40,3,22,28,6.8,8.0,8,20,peaceful,0.7,Avoid housing colourful long-finned male Guppies with Bettas; Bettas often mistake them for rival males.
+platy,Platy,Xiphophorus maculatus,Livebearers,5,60,3,22,27,7.0,8.2,10,25,peaceful,0.9,Hard-water livebearer (10-25 dGH) well suited to hard UK tap water; bright colour morphs can attract Betta chasing.
+molly,Molly,Poecilia sphenops,Livebearers,8,80,3,24,28,7.0,8.4,12,30,peaceful,1.5,Needs hard alkaline water (12-30 dGH) and 80L+; not a match for soft-water nano setups.
+swordtail,Swordtail,Xiphophorus hellerii,Livebearers,12,100,3,22,28,7.0,8.2,10,25,peaceful,2.0,Active 12 cm hard-water swimmer requiring 100L+; too boisterous for long-finned Bettas.
+bronze-corydoras,Bronze Corydoras,Corydoras aeneus,Catfish,7,80,4,22,27,6.0,8.0,2,20,peaceful,1.0,Peaceful substrate-dwelling catfish for 80L+ sand-bottom tanks; usually ignored by calm Bettas.
+panda-corydoras,Panda Corydoras,Corydoras panda,Catfish,5,60,6,20,25,6.0,7.5,2,12,peaceful,0.8,Prefers cooler water (20-25 C) than a typical warm Betta aquarium (24-28 C); check temperature overlap carefully.
+sterbai-corydoras,Sterba's Corydoras,Corydoras sterbai,Catfish,7,80,6,23,28,6.0,7.6,2,15,peaceful,1.0,Warm-tolerant Corydoras (23-28 C) suited to 80L+ planted community tanks with soft sand substrate.
+bristlenose-pleco,Bristlenose Pleco,Ancistrus sp.,Catfish,13,100,1,22,27,6.5,7.8,5,20,peaceful,3.0,Heavy bioload (3.0x) and 100L+ minimum; keep only one mature male per group to avoid cave disputes.
+betta,Betta (male),Betta splendens,Labyrinth,6,20,1,24,28,6.5,7.5,3,12,semi-aggressive,1.0,"Strictly one male per aquarium (OATA and RSPCA both warn against keeping two males together). In 20-30L tanks, house singly."
+pearl-gourami,Pearl Gourami,Trichopodus leerii,Labyrinth,12,100,2,24,28,6.0,7.5,2,15,peaceful,1.8,Avoid housing other labyrinth fish (gouramis) with male Bettas due to surface-territory rivalry.
+german-blue-ram,German Blue Ram,Mikrogeophagus ramirezi,Cichlids,6,80,2,26,30,5.5,7.0,1,8,peaceful,1.2,"Needs warm (26-30 C), soft, acidic water and 80L+; breeding pairs become territorial."
+electric-blue-acara,Electric Blue Acara,Andinoacara pulcher,Cichlids,18,200,1,22,28,6.5,7.5,5,20,semi-aggressive,3.0,Avoid with Bettas or nano fish; reaches 18 cm (3x size ratio predation risk) and requires 200L+.
+angelfish,Angelfish,Pterophyllum scalare,Cichlids,15,200,2,24,29,6.0,7.5,3,15,semi-aggressive,2.5,Avoid with Bettas or tiny tetras; territorial cichlid reaching 15 cm in 200L+ tall aquariums.
+kuhli-loach,Kuhli Loach,Pangio kuhlii,Loaches,10,80,5,24,28,5.5,7.0,1,8,peaceful,0.8,Peaceful nocturnal bottom-dweller for 80L+ sand-substrate tanks; shares warm Southeast Asian range with Bettas.
+cherry-shrimp,Cherry Shrimp,Neocaridina davidi,Shrimp,3,20,10,18,28,6.5,8.0,4,14,peaceful,0.2,Ideal for 20-30L species-only nano tanks; some Bettas prey on adult or juvenile dwarf shrimp even in planted tanks.
+amano-shrimp,Amano Shrimp,Caridina multidentata,Shrimp,5,40,5,18,27,6.5,7.8,5,15,peaceful,0.3,"Larger (5 cm) and more robust than dwarf shrimp; often tolerated by calm Bettas in 40L+ planted setups, though never 100% guaranteed."

@@ -1,0 +1,57 @@
+{
+  "schema_version": "1.0.0",
+  "source_notes": "Grounded in Tropical Fish Co curated UK freshwater species data and OATA / RSPCA welfare principles.",
+  "pairwise_thresholds": {
+    "min_temperature_overlap_c": 2.0,
+    "min_ph_overlap": 0.3,
+    "max_safe_adult_size_ratio": 3.0,
+    "temperament_matrix": {
+      "aggressive_plus_peaceful": "avoid",
+      "semi_aggressive_plus_peaceful": "risky"
+    }
+  },
+  "same_species_rules": {
+    "betta": {
+      "verdict": "avoid",
+      "summary": "Keep one male Betta splendens per aquarium. OATA and RSPCA warn that two males fight and can be severely injured or killed; extra space and plants do not make male cohabitation safe."
+    },
+    "bristlenose-pleco": {
+      "verdict": "risky",
+      "summary": "OATA allows a Bristlenose Pleco alone, in pairs or small groups, usually with at most one mature male per group because mature males compete for caves. Plan separate refuges and a separation option."
+    },
+    "german-blue-ram": {
+      "verdict": "risky",
+      "summary": "Two sexed German Blue Rams are not automatically a compatible pair; rams form territorial pairs, so plan cover and a separation option."
+    },
+    "angelfish": {
+      "verdict": "risky",
+      "summary": "OATA advises a pair or group at minimum, but two randomly chosen angelfish are not automatically compatible; adults form hierarchies and breeding intensifies territorial aggression."
+    },
+    "guppy": {
+      "verdict": "good",
+      "summary": "Social livebearer: OATA advises at least 3 (conservative house guidance 5+ where tank capacity and sex plan allow), with 2 females per male if mixing sexes."
+    },
+    "platy": {
+      "verdict": "good",
+      "summary": "Social livebearer: OATA advises at least 3 platies, starting with 2 females per male if mixing sexes."
+    },
+    "molly": {
+      "verdict": "good",
+      "summary": "Social livebearer: OATA advises at least 3 mollies, starting with 2 females per male if mixing sexes."
+    }
+  },
+  "uk_starter_tank_benchmarks": [
+    {
+      "nominal_litres": 30,
+      "typical_usable_litres": "24-26",
+      "guidance": "Treat a 30-litre tank as a single-species or solo-occupant nano setup (for example one male Betta splendens, a Neocaridina shrimp colony, or a soft-water Chili Rasbora group in a mature planted tank). Avoid active 60L+ community shoalers.",
+      "reference_url": "https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank"
+    },
+    {
+      "nominal_litres": 60,
+      "typical_usable_litres": "50-54",
+      "guidance": "Standard 60 x 30 cm UK first community footprint. Match species to measured local UK tap-water hardness (dGH) and adult size, keeping shoaling fish in full minimum groups (6+) and avoiding overstocking.",
+      "reference_url": "https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank"
+    }
+  ]
+}

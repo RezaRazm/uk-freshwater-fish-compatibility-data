@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this UK freshwater aquarium species and compatibility dataset, please cite it as below."
+title: "UK Freshwater Aquarium Fish Compatibility & Water Parameter Dataset"
+version: "1.0.0"
+date-released: "2026-12-29"
+license: "MIT"
+url: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
+repository-code: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
+authors:
+  - name: "Tropical Fish Co Editorial Team"
+    affiliation: "Tropical Fish Co Ltd (Companies House 17470687)"
+    website: "https://tropicalfishco.co.uk/"
+keywords:
+  - freshwater aquarium
+  - tropical fish
+  - fish compatibility
+  - water parameters
+  - betta splendens
+  - aquarium stocking
+  - united kingdom
