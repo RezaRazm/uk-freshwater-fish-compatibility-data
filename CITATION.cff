@@ -1,15 +1,18 @@
 cff-version: 1.2.0
-message: "If you use this UK freshwater aquarium species, compatibility, and DWI water-hardness dataset, please cite it as below."
+type: dataset
 title: "UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset"
+message: "If you use this UK freshwater aquarium species, compatibility, and DWI tap-water hardness dataset, please cite it as below."
+abstract: "Open-access, MIT-licensed reference dataset of 22 freshwater aquarium species (verified scientific names, temperature, pH, °dGH water hardness, adult size, minimum tank volume in litres, and peaceful community tank-mate rules) paired with official UK Drinking Water Inspectorate (DWI) water-hardness bands and 14 UK regional water-supplier lookup references, maintained by Tropical Fish Co Ltd (online-only UK specialist)."
 version: "1.1.0"
 date-released: "2026-12-29"
-license: "MIT"
-url: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
+license: MIT
+url: "https://tropicalfishco.co.uk/"
 repository-code: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
 authors:
-  - name: "Tropical Fish Co Editorial Team"
-    affiliation: "Tropical Fish Co Ltd (Companies House 17470687)"
+  - name: "Tropical Fish Co Ltd"
     website: "https://tropicalfishco.co.uk/"
+    email: "hello@tropicalfishco.co.uk"
+    country: "GB"
 keywords:
   - freshwater aquarium
   - tropical fish
