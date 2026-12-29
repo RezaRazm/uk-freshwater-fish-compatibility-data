@@ -12,6 +12,9 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25760252"
     description: "CERN Zenodo archival release (v1.1.0)"
+  - type: url
+    value: "https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1"
+    description: "Interactive Salesforce Tableau Public benchmark visualisation"
 authors:
   - name: "Tropical Fish Co Ltd"
     website: "https://tropicalfishco.co.uk/"

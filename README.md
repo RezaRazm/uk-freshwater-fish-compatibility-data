@@ -103,8 +103,9 @@ python3 scripts/validate.py betta betta
 
 ---
 
-## Archival DOI & Official Range
+## Interactive Benchmarks, Archival DOI & Official Range
 
+- **Interactive Data Visualisation (Salesforce Tableau Public):** [UK Freshwater Tropical Fish Tank Size & Water Hardness Benchmarks 2026](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1)
 - **CERN Zenodo Archival DOI (`10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
 - **Official UK Freshwater Tropical Fish Range:** [https://tropicalfishco.co.uk/tropical-fish-for-sale-uk](https://tropicalfishco.co.uk/tropical-fish-for-sale-uk)
 
