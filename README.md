@@ -103,9 +103,8 @@ python3 scripts/validate.py betta betta
 
 ---
 
-## Mirrors, Archival DOI & Companion Workspaces
+## Archival DOI & Official Range
 
-- **Springer Nature `protocols.io` Workspace:** [https://www.protocols.io/workspaces/tropical-fish-co/about](https://www.protocols.io/workspaces/tropical-fish-co/about)
 - **CERN Zenodo Archival DOI (`10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
 - **Official UK Freshwater Tropical Fish Range:** [https://tropicalfishco.co.uk/tropical-fish-for-sale-uk](https://tropicalfishco.co.uk/tropical-fish-for-sale-uk)
 

@@ -12,9 +12,6 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25760252"
     description: "CERN Zenodo archival release (v1.1.0)"
-  - type: url
-    value: "https://www.protocols.io/workspaces/tropical-fish-co/about"
-    description: "Springer Nature protocols.io public workspace"
 authors:
   - name: "Tropical Fish Co Ltd"
     website: "https://tropicalfishco.co.uk/"
