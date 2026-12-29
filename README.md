@@ -26,6 +26,8 @@ This repository provides machine-readable **JSON** and **CSV** tables plus a zer
 | [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
 | [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, size ratio, temperament) and OATA/RSPCA-aligned same-species rules. |
 | [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
+| [`DATASET_CARD.md`](DATASET_CARD.md) | Hugging Face Datasets YAML card ready for mirror publishing. |
+| [`dataset-metadata.json`](dataset-metadata.json) | Kaggle Datasets metadata schema ready for mirror publishing. |
 | [`CITATION.cff`](CITATION.cff) | Standard software/dataset citation metadata (`v1.1.0`). |
 
 ---

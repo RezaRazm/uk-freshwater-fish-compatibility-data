@@ -1,0 +1,42 @@
+{
+  "title": "UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset",
+  "id": "rezarazm/uk-freshwater-fish-compatibility-data",
+  "licenses": [
+    {
+      "name": "MIT"
+    }
+  ],
+  "subtitle": "Metric UK freshwater species parameters (C, pH, dGH, litres) and official DWI tap-water hardness bands",
+  "description": "Open-source MIT-licensed dataset of 22 commonly kept UK freshwater aquarium fish and shrimp species paired with official UK Drinking Water Inspectorate (DWI) water-hardness classifications (mg/L CaCO3 to dGH), 14 UK water-company lookup routes, and OATA/RSPCA-aligned compatibility rules. Maintained by Tropical Fish Co Ltd (https://tropicalfishco.co.uk/, Companies House 17470687, online-only UK freshwater retailer delivering via licensed live-animal courier with a live arrival guarantee). Public contact: hello@tropicalfishco.co.uk.",
+  "keywords": [
+    "biology",
+    "animals",
+    "aquarium",
+    "freshwater-fish",
+    "united-kingdom",
+    "water-quality",
+    "tabular"
+  ],
+  "resources": [
+    {
+      "path": "data/species.csv",
+      "description": "22 UK freshwater aquarium species with scientific names, adult length (cm), min tank litres, min group size, temp C, pH, dGH, temperament, bioload factor, and Betta cohabitation notes."
+    },
+    {
+      "path": "data/uk-water-hardness.csv",
+      "description": "Official UK DWI 5-band water-hardness scale (mg/L CaCO3 and exact dGH conversions) mapped to compatible species IDs."
+    },
+    {
+      "path": "data/species.json",
+      "description": "JSON source of the 22-species metric UK freshwater dataset."
+    },
+    {
+      "path": "data/uk-water-hardness.json",
+      "description": "JSON source of the DWI hardness bands and 14 UK regional water-supplier lookup URLs."
+    },
+    {
+      "path": "data/compatibility-rules.json",
+      "description": "Pairwise compatibility thresholds and OATA/RSPCA-aligned same-species rules."
+    }
+  ]
+}
