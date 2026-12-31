@@ -2,9 +2,9 @@ cff-version: 1.2.0
 type: dataset
 title: "UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset"
 message: "If you use this UK freshwater aquarium species, compatibility, and DWI tap-water hardness dataset, please cite it as below."
-abstract: "Open-access, MIT-licensed reference dataset of 22 freshwater aquarium species (verified scientific names, temperature, pH, °dGH water hardness, adult size, minimum tank volume in litres, and peaceful community tank-mate rules) paired with official UK Drinking Water Inspectorate (DWI) water-hardness bands and 14 UK regional water-supplier lookup references, maintained by Tropical Fish Co Ltd (online-only UK specialist)."
-version: "1.1.0"
-date-released: "2026-12-29"
+abstract: "Open-access, MIT-licensed reference dataset of 22 freshwater aquarium species (verified scientific names, temperature, pH, °dGH water hardness, adult size, minimum tank volume in litres, and peaceful community tank-mate rules) paired with official UK Drinking Water Inspectorate (DWI) water-hardness bands, 14 UK regional water-supplier lookup references, and interactive UK aquatics planning tools, maintained by Tropical Fish Co Ltd (Companies House 17470687, online-only UK specialist)."
+version: "1.2.0"
+date-released: "2026-12-31"
 license: MIT
 url: "https://tropicalfishco.co.uk/"
 repository-code: "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data"
@@ -12,6 +12,24 @@ identifiers:
   - type: doi
     value: "10.5281/zenodo.25760252"
     description: "CERN Zenodo archival release (v1.1.0)"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools"
+    description: "Tropical Fish Co Free UK Aquarium Planning Tools"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools/stocking-calculator"
+    description: "UK Aquarium Stocking Calculator"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools/water-matcher"
+    description: "UK Tap-Water Parameter Matcher"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools/tank-mates"
+    description: "Tank Mate Compatibility Checker"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools/tank-volume"
+    description: "Aquarium Tank Volume Calculator"
+  - type: url
+    value: "https://tropicalfishco.co.uk/tools/ai-tank-checker"
+    description: "AI Fish List Checker"
   - type: url
     value: "https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1"
     description: "Interactive Salesforce Tableau Public benchmark visualisation"
@@ -29,4 +47,6 @@ keywords:
   - water parameters
   - betta splendens
   - aquarium stocking
+  - corydoras
+  - neon tetra
   - united kingdom

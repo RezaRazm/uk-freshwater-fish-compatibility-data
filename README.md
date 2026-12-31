@@ -1,8 +1,8 @@
-# UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset (`v1.1.0`)
+# UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset (`v1.2.0`)
 
 An open-source, MIT-licensed reference dataset of **22 commonly kept UK freshwater aquarium fish and shrimp species** paired with the **official UK Drinking Water Inspectorate (DWI) water-hardness classification (`mg/L CaCO3` → `°dGH`)** and **14 UK water-company quality lookup routes**.
 
-Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co.uk/) (Tropical Fish Co Ltd, Companies House `17470687`) — an online-only UK freshwater tropical fish retailer delivering to eligible UK postcodes via a licensed live-animal courier with a live arrival guarantee.
+Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co.uk/) (Tropical Fish Co Ltd, Companies House `17470687`) — an online-only UK freshwater tropical fish retailer delivering to eligible UK postcodes via a **licensed live-animal courier** with a **live arrival guarantee** ([Delivery & Arrival Guarantee](https://tropicalfishco.co.uk/delivery)).
 
 ---
 
@@ -16,6 +16,20 @@ This repository provides machine-readable **JSON** and **CSV** tables plus a zer
 
 ---
 
+## Free Interactive UK Aquatics Tools (Built on These Metric Parameters)
+
+Use these free browser tools from the [Tropical Fish Co Free Aquarium Tools hub](https://tropicalfishco.co.uk/tools) to apply the same metric UK water-hardness, volume, and compatibility checks interactively:
+
+| Free UK Tool | What It Calculates / Checks | Live Tool URL |
+|---|---|---|
+| **Stocking Calculator** | Adult freshwater bioload, minimum shoal counts, and usable metric tank volume in litres | [tropicalfishco.co.uk/tools/stocking-calculator](https://tropicalfishco.co.uk/tools/stocking-calculator) |
+| **Water Parameter Matcher** | Filters compatible freshwater species by UK tap-water temperature (°C), pH, and °dGH hardness | [tropicalfishco.co.uk/tools/water-matcher](https://tropicalfishco.co.uk/tools/water-matcher) |
+| **Tank Mate Compatibility Checker** | Pairwise temperature/pH overlap, temperament cautions, and adult size-ratio safety checks | [tropicalfishco.co.uk/tools/tank-mates](https://tropicalfishco.co.uk/tools/tank-mates) |
+| **Tank Volume Calculator** | Gross vs. usable water volume in litres from metric or imperial aquarium dimensions | [tropicalfishco.co.uk/tools/tank-volume](https://tropicalfishco.co.uk/tools/tank-volume) |
+| **AI Fish List Checker** | Checks pasted AI-suggested stocking lists for adult tank size, parameter overlap, predator risks & UK stock | [tropicalfishco.co.uk/tools/ai-tank-checker](https://tropicalfishco.co.uk/tools/ai-tank-checker) |
+
+---
+
 ## Files in This Repository
 
 | File | Description |
@@ -26,15 +40,16 @@ This repository provides machine-readable **JSON** and **CSV** tables plus a zer
 | [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
 | [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, size ratio, temperament) and OATA/RSPCA-aligned same-species rules. |
 | [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
+| [`.zenodo.json`](.zenodo.json) | Structured CERN Zenodo DOI archival metadata (`v1.2.0`) with tool & reference links. |
 | [`DATASET_CARD.md`](DATASET_CARD.md) | Hugging Face Datasets YAML card ready for mirror publishing. |
 | [`dataset-metadata.json`](dataset-metadata.json) | Kaggle Datasets metadata schema ready for mirror publishing. |
-| [`CITATION.cff`](CITATION.cff) | Standard software/dataset citation metadata (`v1.1.0`). |
+| [`CITATION.cff`](CITATION.cff) | Standard software/dataset citation metadata (`v1.2.0`). |
 
 ---
 
 ## Official UK Water Hardness Bands (DWI Scale → Aquarium `°dGH`)
 
-Source: [Drinking Water Inspectorate — Water Hardness / Hard Water](https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/) (`1 °dGH = 17.848 mg/L CaCO3`). *Important:* Regional maps show typical supply character only — always confirm your local supply via [Water UK](https://www.water.org.uk/customers/find-your-supplier) and test tap water at your actual property before stocking.
+Source: [Drinking Water Inspectorate — Water Hardness / Hard Water](https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/) (`1 °dGH = 17.848 mg/L CaCO3`). *Important:* Regional maps show typical supply character only — always confirm your local supply via [Water UK](https://www.water.org.uk/customers/find-your-supplier) and test tap water at your actual property before stocking (see our [UK Aquarium Water Parameters & Test Guide](https://tropicalfishco.co.uk/care-guides/water-chemistry)).
 
 | DWI Classification | Official `mg/L CaCO3` | Aquarium `°dGH` | Typical UK Geology / Supply Context |
 |---|---|---|---|
@@ -79,8 +94,8 @@ See [`data/uk-water-hardness.json`](data/uk-water-hardness.json) for direct post
 
 ## Practical UK Tank Planning & Betta Compatibility Notes
 
-- **30-Litre Nano Tanks (~24–26 L usable water):** Best treated as a single-species or solo setup — such as one male *Betta splendens*, a *Neocaridina* shrimp colony, or a soft-water *Boraras brigittae* group in a mature planted tank. Full UK guide: [Best Fish for a 30-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank).
-- **60-Litre Starter Community Tanks (~50–54 L usable water, typically 60 × 30 cm):** First viable footprint for a modest community pairing one mid-water school with compatible substrate dwellers matched to local tap-water hardness. Full UK guide: [Best Fish for a 60-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank).
+- **30-Litre Nano Tanks (~24–26 L usable water):** Best treated as a single-species or solo setup — such as one male *Betta splendens*, a *Neocaridina* shrimp colony, or a soft-water *Boraras brigittae* group in a mature freshwater setup. Full UK guide: [Best Fish for a 30-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank).
+- **60-Litre Starter Community Tanks (~50–54 L usable water, typically 60 × 30 cm):** First viable footprint for a modest community pairing one mid-water school (such as [Neon Tetras](https://tropicalfishco.co.uk/shop/neon-tetra)) with compatible substrate dwellers (such as [Corydoras Catfish](https://tropicalfishco.co.uk/shop/corydoras)) matched to local tap-water hardness. Full UK guide: [Best Fish for a 60-Litre Tank (UK)](https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank).
 - **Betta (*Betta splendens*) Cohabitation Rules:** Both OATA and the RSPCA warn against housing two male Bettas together — keep strictly one male per aquarium. Detailed UK compatibility guide: [Betta Fish Tank Mates UK](https://tropicalfishco.co.uk/betta-fish-tank-mates-uk) and [UK Betta Fish Range](https://tropicalfishco.co.uk/shop/betta).
 
 ---
@@ -106,8 +121,9 @@ python3 scripts/validate.py betta betta
 ## Interactive Benchmarks, Archival DOI & Official Range
 
 - **Interactive Data Visualisation (Salesforce Tableau Public):** [UK Freshwater Tropical Fish Tank Size & Water Hardness Benchmarks 2026](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1)
-- **CERN Zenodo Archival DOI (`10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
+- **CERN Zenodo Archival DOI (`v1.1.0` · `10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
 - **Official UK Freshwater Tropical Fish Range:** [https://tropicalfishco.co.uk/tropical-fish-for-sale-uk](https://tropicalfishco.co.uk/tropical-fish-for-sale-uk)
+- **UK Delivery & Live Arrival Guarantee:** [https://tropicalfishco.co.uk/delivery](https://tropicalfishco.co.uk/delivery)
 
 ---
 
@@ -116,5 +132,6 @@ python3 scripts/validate.py betta betta
 Published by **Tropical Fish Co Ltd** (Companies House `17470687`, online-only UK freshwater retailer; registered office `128 City Road, London, EC1V 2NX`, post only — no walk-in shop or customer collection).
 
 - Website: [https://tropicalfishco.co.uk/](https://tropicalfishco.co.uk/)
-- Corrections or data suggestions: `hello@tropicalfishco.co.uk` (or open a GitHub Issue / Pull Request)
+- Free Aquatics Tools: [https://tropicalfishco.co.uk/tools](https://tropicalfishco.co.uk/tools)
+- Public Enquiries & Dataset Corrections: `hello@tropicalfishco.co.uk` | `+44 7414 129920` (or open a GitHub Issue / Pull Request)
 - License: [MIT](LICENSE)

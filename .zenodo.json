@@ -1,0 +1,81 @@
+{
+  "title": "UK Freshwater Aquarium Fish Compatibility & Tap-Water Hardness Dataset",
+  "upload_type": "dataset",
+  "access_right": "open",
+  "license": "MIT",
+  "language": "eng",
+  "version": "1.2.0",
+  "creators": [
+    {
+      "name": "Tropical Fish Co Ltd",
+      "affiliation": "Tropical Fish Co Ltd (Companies House 17470687, United Kingdom)"
+    }
+  ],
+  "keywords": [
+    "freshwater aquarium",
+    "tropical fish",
+    "fish compatibility",
+    "uk water hardness",
+    "dgh",
+    "drinking water inspectorate",
+    "aquarium stocking calculator",
+    "water parameters",
+    "betta splendens",
+    "corydoras",
+    "neon tetra",
+    "united kingdom"
+  ],
+  "description": "<p>An open-source, MIT-licensed UK freshwater aquarium reference dataset of <strong>22 commonly kept freshwater fish and shrimp species</strong> paired with the official <strong>UK Drinking Water Inspectorate (DWI) 5-band tap-water hardness scale</strong> (<code>mg/L CaCO3</code> to <code>&deg;dGH</code> via <code>17.848</code>), <strong>14 UK regional water-supplier quality lookup routes</strong>, and OATA/RSPCA-aligned pairwise compatibility rules, plus a zero-dependency Python 3.9+ validator (<code>scripts/validate.py</code>).</p><p>Maintained by <a href=\"https://tropicalfishco.co.uk/\">Tropical Fish Co</a> (<strong>Tropical Fish Co Ltd</strong>, Companies House <code>17470687</code>) &mdash; an online-only UK freshwater tropical fish specialist delivering across eligible UK postcodes via a <strong>licensed live-animal courier</strong> backed by a <strong>live arrival guarantee</strong>.</p><h3>Free Interactive UK Aquatics Planning Tools</h3><p>Hobbyists, club volunteers, and educators can apply these metric UK parameters directly using the free browser tools on the <a href=\"https://tropicalfishco.co.uk/tools\">Tropical Fish Co Free Aquarium Tools hub</a>:</p><ul><li><a href=\"https://tropicalfishco.co.uk/tools/stocking-calculator\">UK Aquarium Stocking Calculator</a> &mdash; models adult freshwater fish bioload, minimum shoal counts, and usable metric tank volume in litres.</li><li><a href=\"https://tropicalfishco.co.uk/tools/water-matcher\">UK Tap-Water Parameter Matcher</a> &mdash; filters compatible freshwater species by local UK temperature (&deg;C), pH, and general hardness (&deg;dGH).</li><li><a href=\"https://tropicalfishco.co.uk/tools/tank-mates\">Tank Mate Compatibility Checker</a> &mdash; checks pairwise temperature overlap, pH overlap, temperament cautions, and adult size ratios before adding new fish.</li><li><a href=\"https://tropicalfishco.co.uk/tools/tank-volume\">Aquarium Tank Volume Calculator</a> &mdash; converts metric or imperial tank dimensions into gross and realistic usable water volume (accounting for substrate and hardscape displacement).</li><li><a href=\"https://tropicalfishco.co.uk/tools/ai-tank-checker\">AI Fish List Checker</a> &mdash; verifies AI-suggested stocking lists against realistic adult tank sizes, water-parameter overlap, predator risks, and UK availability.</li></ul><h3>Matching UK Care Guides, Benchmarks &amp; Freshwater Species Ranges</h3><ul><li><strong>Water Chemistry &amp; Tank-Size Guides:</strong> <a href=\"https://tropicalfishco.co.uk/care-guides/water-chemistry\">UK Aquarium Water Parameters &amp; Test Guide</a>, <a href=\"https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank\">Best Fish for a 30-Litre Tank (UK)</a>, <a href=\"https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank\">Best Fish for a 60-Litre Tank (UK)</a>, and <a href=\"https://tropicalfishco.co.uk/betta-fish-tank-mates-uk\">Betta Fish Tank Mates UK Compatibility Guide</a>.</li><li><strong>Core Freshwater Species &amp; Delivery Reference:</strong> <a href=\"https://tropicalfishco.co.uk/tropical-fish-for-sale-uk\">UK Freshwater Tropical Fish Range</a>, <a href=\"https://tropicalfishco.co.uk/shop/betta\">Betta Fish (Betta splendens)</a>, <a href=\"https://tropicalfishco.co.uk/shop/neon-tetra\">Neon Tetras (Paracheirodon innesi)</a>, <a href=\"https://tropicalfishco.co.uk/shop/corydoras\">Corydoras Catfish</a>, and <a href=\"https://tropicalfishco.co.uk/delivery\">UK Licensed Live-Animal Courier Delivery &amp; Live Arrival Guarantee</a>.</li><li><strong>Interactive Benchmark Visualisation:</strong> <a href=\"https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1\">UK Freshwater Tropical Fish Tank Size &amp; Water Hardness Benchmarks 2026 (Tableau Public)</a>.</li></ul><h3>Maintainer &amp; Provenance</h3><p>Published under the MIT License by <strong>Tropical Fish Co Ltd</strong> (Companies House <code>17470687</code>; online-only UK retailer; registered office <code>128 City Road, London, EC1V 2NX</code>, post only &mdash; no walk-in shop or customer collection). Public enquiries &amp; dataset corrections: <code>hello@tropicalfishco.co.uk</code> | <code>+44 7414 129920</code>.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://tropicalfishco.co.uk/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools/stocking-calculator",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools/water-matcher",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools/tank-mates",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools/tank-volume",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/tools/ai-tank-checker",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://tropicalfishco.co.uk/care-guides/water-chemistry",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1",
+      "relation": "isSupplementedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://www.dwi.gov.uk/consumers/learn-more-about-your-water/water-hardness-hard-water/",
+      "relation": "cites",
+      "scheme": "url"
+    }
+  ]
+}

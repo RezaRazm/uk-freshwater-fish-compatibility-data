@@ -46,12 +46,20 @@ Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co
 - Educational and veterinary welfare tools checking minimum tank volumes and adult social group sizes.
 - Grounded retrieval-augmented generation (RAG) and evaluation benchmarks for UK freshwater fishkeeping questions.
 
-## Related UK Reference Guides
+## Related Free UK Aquatics Tools & Reference Guides
 
+- [Free Aquarium Tools Hub](https://tropicalfishco.co.uk/tools)
+- [UK Aquarium Stocking Calculator](https://tropicalfishco.co.uk/tools/stocking-calculator)
+- [UK Tap-Water Parameter Matcher](https://tropicalfishco.co.uk/tools/water-matcher)
+- [Tank Mate Compatibility Checker](https://tropicalfishco.co.uk/tools/tank-mates)
+- [Aquarium Tank Volume Calculator](https://tropicalfishco.co.uk/tools/tank-volume)
+- [AI Fish List Checker](https://tropicalfishco.co.uk/tools/ai-tank-checker)
+- [UK Aquarium Water Parameters & Test Guide](https://tropicalfishco.co.uk/care-guides/water-chemistry)
 - [Best Fish for a 30-Litre Tank (UK Guide)](https://tropicalfishco.co.uk/blog/best-fish-for-30-litre-tank)
 - [Best Fish for a 60-Litre Tank (UK Guide)](https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank)
 - [Betta Fish Tank Mates UK Compatibility Guide](https://tropicalfishco.co.uk/betta-fish-tank-mates-uk)
 - [UK Betta Fish Range](https://tropicalfishco.co.uk/shop/betta)
+- [UK Delivery & Live Arrival Guarantee](https://tropicalfishco.co.uk/delivery)
 
 ## Data Provenance & Limitations
 
@@ -62,6 +70,6 @@ Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co
 ## Licensing & Contact
 
 - **License:** MIT (`LICENSE`)
-- **Citation:** See `CITATION.cff` (`v1.1.0`)
+- **Citation:** See `CITATION.cff` (`v1.2.0`)
 - **Maintainer:** Tropical Fish Co Ltd (Companies House `17470687`, registered office `128 City Road, London, EC1V 2NX`, post only — no walk-in shop or customer collection)
-- **Public Contact:** `hello@tropicalfishco.co.uk`
+- **Public Contact:** `hello@tropicalfishco.co.uk` | `+44 7414 129920`
