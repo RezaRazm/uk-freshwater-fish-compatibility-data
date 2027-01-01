@@ -62,6 +62,9 @@ def species_for_dgh(species, dgh_min, dgh_max):
     return matched
 
 
+VERDICT_RANK = {"good": 0, "risky": 1, "avoid": 2}
+
+
 def check_pair(a, b, rules):
     if a["id"] == b["id"]:
         rule = rules["same_species_rules"].get(a["id"])
@@ -74,6 +77,7 @@ def check_pair(a, b, rules):
     thresholds = rules["pairwise_thresholds"]
     reasons = []
     flags = 0
+    floor = "good"  # the verdict can never be more lenient than this
 
     temp_overlap = max(0.0, min(a["temp_c_max"], b["temp_c_max"]) - max(a["temp_c_min"], b["temp_c_min"]))
     if temp_overlap < thresholds["min_temperature_overlap_c"]:
@@ -83,9 +87,16 @@ def check_pair(a, b, rules):
         flags += 2
 
     ph_overlap = max(0.0, min(a["ph_max"], b["ph_max"]) - max(a["ph_min"], b["ph_min"]))
-    if ph_overlap < thresholds["min_ph_overlap"]:
+    if ph_overlap < thresholds["min_ph_overlap"] - 1e-9:
         reasons.append(f"pH mismatch ({a['ph_min']}-{a['ph_max']} vs {b['ph_min']}-{b['ph_max']})")
         flags += 2
+
+    if min(a["hardness_dgh_max"], b["hardness_dgh_max"]) <= max(a["hardness_dgh_min"], b["hardness_dgh_min"]):
+        reasons.append(
+            f"Hardness mismatch ({a['hardness_dgh_min']}-{a['hardness_dgh_max']} dGH vs "
+            f"{b['hardness_dgh_min']}-{b['hardness_dgh_max']} dGH)"
+        )
+        floor = "risky"
 
     temps = {a["temperament"], b["temperament"]}
     if temps == {"aggressive", "peaceful"}:
@@ -100,10 +111,21 @@ def check_pair(a, b, rules):
         reasons.append(f"Large adult size ratio ({a['adult_size_cm']} cm vs {b['adult_size_cm']} cm)")
         flags += 2
 
-    if not reasons:
-        reasons.append("Temperature, pH, size ratio, and temperament are compatible.")
+    if {a["category"], b["category"]} == {"Shrimp", "Cichlids"}:
+        reasons.append("Cichlids may eat shrimp, especially young ones")
+        floor = "risky"
 
-    verdict = "good" if flags == 0 else ("risky" if flags <= 2 else "avoid")
+    if "betta" in (a["id"], b["id"]):
+        note = (b if a["id"] == "betta" else a)["betta_cohabitation_note"]
+        if "betta" in note.lower():
+            reasons.append(note)
+        if note.startswith("Avoid"):
+            floor = "avoid"
+
+    scored = "good" if flags == 0 else ("risky" if flags <= 2 else "avoid")
+    verdict = max(scored, floor, key=VERDICT_RANK.get)
+    if verdict == "good":
+        reasons.insert(0, "Temperature, pH, hardness, size ratio, and temperament are compatible.")
     return verdict, reasons
 
 
@@ -166,6 +188,9 @@ def validate():
     assert v_angelfish_chili == "avoid"
     v_neon_harlequin, _ = check_pair(by_id["neon-tetra"], by_id["harlequin-rasbora"], rules)
     assert v_neon_harlequin == "good"
+    assert check_pair(by_id["neon-tetra"], by_id["molly"], rules)[0] == "risky"  # no shared hardness range
+    assert check_pair(by_id["german-blue-ram"], by_id["cherry-shrimp"], rules)[0] == "risky"
+    assert check_pair(by_id["betta"], by_id["angelfish"], rules)[0] == "avoid"
 
     # Deterministic check: Chili Rasbora (1-5 dGH) must NOT match Very hard (>16.8 dGH); Molly (12-30 dGH) MUST match Very hard
     very_hard_ids = species_for_dgh(species, 16.8, None)

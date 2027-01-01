@@ -1,0 +1,21 @@
+{
+  "name": "uk-fish-compatibility-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for UK freshwater aquariums: species care lookup, tank-mate checks and tap-water hardness matching. Offline, read-only.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Tropical Fish Co Ltd <hello@tropicalfishco.co.uk> (https://tropicalfishco.co.uk/)",
+  "homepage": "https://tropicalfishco.co.uk/tools",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data.git",
+    "directory": "mcp"
+  },
+  "bugs": "https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data/issues",
+  "mcpName": "io.github.RezaRazm/uk-fish-compatibility",
+  "bin": { "uk-fish-compatibility-mcp": "src/server.js" },
+  "files": ["src"],
+  "scripts": { "test": "node --test test/" },
+  "engines": { "node": ">=20" },
+  "keywords": ["mcp", "mcp-server", "aquarium", "fishkeeping", "tropical-fish", "freshwater-fish", "water-hardness", "tank-mates", "uk"]
+}

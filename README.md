@@ -38,8 +38,9 @@ Use these free browser tools from the [Tropical Fish Co Free Aquarium Tools hub]
 | [`data/species.csv`](data/species.csv) | Flat UTF-8 CSV mirror of `species.json` for spreadsheets, R, pandas, and SQLite. |
 | [`data/uk-water-hardness.json`](data/uk-water-hardness.json) | Official UK DWI 5-band hardness scale (`mg/L CaCO3` & exact `°dGH` conversions via `17.848`) + 14 UK regional water-company lookup URLs. |
 | [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
-| [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, size ratio, temperament) and OATA/RSPCA-aligned same-species rules. |
+| [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, `°dGH` overlap, size ratio, temperament), cautions for Bettas and for shrimp with cichlids, and OATA/RSPCA-aligned same-species rules. |
 | [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
+| [`mcp/`](mcp/) | Model Context Protocol server, so an AI assistant can look up these species, check a pair and match a tap-water reading. Runs offline with no dependencies. |
 | [`.zenodo.json`](.zenodo.json) | Structured CERN Zenodo DOI archival metadata (`v1.2.0`) with tool & reference links. |
 | [`DATASET_CARD.md`](DATASET_CARD.md) | Hugging Face Datasets YAML card ready for mirror publishing. |
 | [`dataset-metadata.json`](dataset-metadata.json) | Kaggle Datasets metadata schema ready for mirror publishing. |
@@ -115,6 +116,8 @@ python3 scripts/validate.py --hardness 15
 python3 scripts/validate.py betta harlequin-rasbora
 python3 scripts/validate.py betta betta
 ```
+
+Since `v1.2.0`, the pair check also compares hardness, flags shrimp kept with cichlids and applies each species' Betta note. It is stricter than before: a Neon Tetra and a Molly, which share no hardness range, now come back as `risky`. The species and hardness figures have not changed.
 
 ---
 

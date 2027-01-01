@@ -8,6 +8,11 @@
     "temperament_matrix": {
       "aggressive_plus_peaceful": "avoid",
       "semi_aggressive_plus_peaceful": "risky"
+    },
+    "minimum_verdicts": {
+      "no_shared_hardness_range": "risky",
+      "cichlid_plus_shrimp": "risky",
+      "betta_note_starting_avoid": "avoid"
     }
   },
   "same_species_rules": {

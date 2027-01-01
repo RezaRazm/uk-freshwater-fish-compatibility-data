@@ -1,0 +1,605 @@
+{
+ "species": [
+  {
+   "id": "amano-shrimp",
+   "name": "Amano Shrimp",
+   "latin": "Caridina multidentata",
+   "category": "Shrimp",
+   "size": 5,
+   "tank": 40,
+   "group": 5,
+   "temp": [
+    18,
+    27
+   ],
+   "ph": [
+    6.5,
+    7.8
+   ],
+   "dgh": [
+    5,
+    15
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/amano-shrimp",
+   "care": "/care-guides/amano-shrimp",
+   "note": "Larger (5 cm) and more robust than dwarf shrimp; often tolerated by calm Bettas in 40L+ planted setups, though never 100% guaranteed."
+  },
+  {
+   "id": "angelfish",
+   "name": "Angelfish",
+   "latin": "Pterophyllum scalare",
+   "category": "Cichlids",
+   "size": 15,
+   "tank": 200,
+   "group": 2,
+   "temp": [
+    24,
+    29
+   ],
+   "ph": [
+    6.0,
+    7.5
+   ],
+   "dgh": [
+    3,
+    15
+   ],
+   "temperament": "semi-aggressive",
+   "shop": "/shop/angelfish",
+   "care": "/care-guides/angelfish",
+   "note": "Avoid with Bettas or tiny tetras; territorial cichlid reaching 15 cm in 200L+ tall aquariums."
+  },
+  {
+   "id": "betta",
+   "name": "Betta (male)",
+   "latin": "Betta splendens",
+   "category": "Labyrinth",
+   "size": 6,
+   "tank": 20,
+   "group": 1,
+   "temp": [
+    24,
+    28
+   ],
+   "ph": [
+    6.5,
+    7.5
+   ],
+   "dgh": [
+    3,
+    12
+   ],
+   "temperament": "semi-aggressive",
+   "shop": "/shop/betta",
+   "care": "/care-guides/betta-fish"
+  },
+  {
+   "id": "bristlenose-pleco",
+   "name": "Bristlenose Pleco",
+   "latin": "Ancistrus sp.",
+   "category": "Catfish",
+   "size": 13,
+   "tank": 100,
+   "group": 1,
+   "temp": [
+    22,
+    27
+   ],
+   "ph": [
+    6.5,
+    7.8
+   ],
+   "dgh": [
+    5,
+    20
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/bristlenose-pleco",
+   "care": "/care-guides/bristlenose-pleco",
+   "note": "Heavy bioload (3.0x) and 100L+ minimum; keep only one mature male per group to avoid cave disputes."
+  },
+  {
+   "id": "bronze-corydoras",
+   "name": "Bronze Corydoras",
+   "latin": "Corydoras aeneus",
+   "category": "Catfish",
+   "size": 7,
+   "tank": 80,
+   "group": 4,
+   "temp": [
+    22,
+    27
+   ],
+   "ph": [
+    6.0,
+    8.0
+   ],
+   "dgh": [
+    2,
+    20
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/corydoras",
+   "care": "/bronze-corydoras-uk",
+   "note": "Peaceful substrate-dwelling catfish for 80L+ sand-bottom tanks; usually ignored by calm Bettas."
+  },
+  {
+   "id": "cardinal-tetra",
+   "name": "Cardinal Tetra",
+   "latin": "Paracheirodon axelrodi",
+   "category": "Tetras",
+   "size": 5,
+   "tank": 60,
+   "group": 6,
+   "temp": [
+    23,
+    27
+   ],
+   "ph": [
+    5.5,
+    7.0
+   ],
+   "dgh": [
+    1,
+    10
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/cardinal-tetra",
+   "care": "/care-guides/cardinal-tetra",
+   "note": "Soft-water shoaler for 60L+ heated tanks; check Betta individual temperament and maintain dense planting."
+  },
+  {
+   "id": "cherry-shrimp",
+   "name": "Cherry Shrimp",
+   "latin": "Neocaridina davidi",
+   "category": "Shrimp",
+   "size": 3,
+   "tank": 20,
+   "group": 10,
+   "temp": [
+    18,
+    28
+   ],
+   "ph": [
+    6.5,
+    8.0
+   ],
+   "dgh": [
+    4,
+    14
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/cherry-shrimp",
+   "care": "/care-guides/cherry-shrimp",
+   "note": "Ideal for 20-30L species-only nano tanks; some Bettas prey on adult or juvenile dwarf shrimp even in planted tanks."
+  },
+  {
+   "id": "chili-rasbora",
+   "name": "Chili Rasbora",
+   "latin": "Boraras brigittae",
+   "category": "Rasboras",
+   "size": 2,
+   "tank": 30,
+   "group": 8,
+   "temp": [
+    24,
+    28
+   ],
+   "ph": [
+    4.5,
+    6.5
+   ],
+   "dgh": [
+    1,
+    5
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/rasboras-danios",
+   "care": "/chili-rasbora-uk",
+   "note": "Soft, acidic micro-rasbora suited to species-only 30L nano tanks; very small (2 cm) and risks predation by adult Bettas."
+  },
+  {
+   "id": "electric-blue-acara",
+   "name": "Electric Blue Acara",
+   "latin": "Andinoacara pulcher",
+   "category": "Cichlids",
+   "size": 18,
+   "tank": 200,
+   "group": 1,
+   "temp": [
+    22,
+    28
+   ],
+   "ph": [
+    6.5,
+    7.5
+   ],
+   "dgh": [
+    5,
+    20
+   ],
+   "temperament": "semi-aggressive",
+   "shop": "/shop/cichlids-south-american",
+   "care": null,
+   "note": "Avoid with Bettas or nano fish; reaches 18 cm (3x size ratio predation risk) and requires 200L+."
+  },
+  {
+   "id": "ember-tetra",
+   "name": "Ember Tetra",
+   "latin": "Hyphessobrycon amandae",
+   "category": "Tetras",
+   "size": 2,
+   "tank": 40,
+   "group": 6,
+   "temp": [
+    23,
+    29
+   ],
+   "ph": [
+    5.5,
+    7.0
+   ],
+   "dgh": [
+    1,
+    10
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/tetras",
+   "care": "/care-guides/ember-tetra",
+   "note": "Warm-water nano tetra (40L+ minimum for a shoal of 6+); subdued size suits peaceful Betta community tanks with planting, though individual Betta temperament still governs safety."
+  },
+  {
+   "id": "german-blue-ram",
+   "name": "German Blue Ram",
+   "latin": "Mikrogeophagus ramirezi",
+   "category": "Cichlids",
+   "size": 6,
+   "tank": 80,
+   "group": 2,
+   "temp": [
+    26,
+    30
+   ],
+   "ph": [
+    5.5,
+    7.0
+   ],
+   "dgh": [
+    1,
+    8
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/ram-cichlids",
+   "care": "/german-blue-ram-uk",
+   "note": "Needs warm (26-30°C), soft, acidic water and 80L+; breeding pairs become territorial."
+  },
+  {
+   "id": "guppy",
+   "name": "Guppy",
+   "latin": "Poecilia reticulata",
+   "category": "Livebearers",
+   "size": 4,
+   "tank": 40,
+   "group": 3,
+   "temp": [
+    22,
+    28
+   ],
+   "ph": [
+    6.8,
+    8.0
+   ],
+   "dgh": [
+    8,
+    20
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/guppy",
+   "care": "/care-guides/guppy",
+   "note": "Avoid housing colourful long-finned male Guppies with Bettas; Bettas often mistake them for rival males."
+  },
+  {
+   "id": "harlequin-rasbora",
+   "name": "Harlequin Rasbora",
+   "latin": "Trigonostigma heteromorpha",
+   "category": "Rasboras",
+   "size": 5,
+   "tank": 60,
+   "group": 6,
+   "temp": [
+    22,
+    27
+   ],
+   "ph": [
+    6.0,
+    7.5
+   ],
+   "dgh": [
+    2,
+    15
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/harlequin-rasbora",
+   "care": "/care-guides/harlequin-rasbora",
+   "note": "Widely kept in 60L+ planted communities with peaceful Bettas; overlapping Southeast Asian temperature and pH range."
+  },
+  {
+   "id": "kuhli-loach",
+   "name": "Kuhli Loach",
+   "latin": "Pangio kuhlii",
+   "category": "Loaches",
+   "size": 10,
+   "tank": 80,
+   "group": 5,
+   "temp": [
+    24,
+    28
+   ],
+   "ph": [
+    5.5,
+    7.0
+   ],
+   "dgh": [
+    1,
+    8
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/kuhli-loach",
+   "care": "/care-guides/kuhli-loach",
+   "note": "Peaceful nocturnal bottom-dweller for 80L+ sand-substrate tanks; shares warm Southeast Asian range with Bettas."
+  },
+  {
+   "id": "molly",
+   "name": "Molly",
+   "latin": "Poecilia sphenops",
+   "category": "Livebearers",
+   "size": 8,
+   "tank": 80,
+   "group": 3,
+   "temp": [
+    24,
+    28
+   ],
+   "ph": [
+    7.0,
+    8.4
+   ],
+   "dgh": [
+    12,
+    30
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/molly-fish",
+   "care": "/care-guides/molly-fish",
+   "note": "Needs hard alkaline water (12-30 dGH) and 80L+; not a match for soft-water nano setups."
+  },
+  {
+   "id": "neon-tetra",
+   "name": "Neon Tetra",
+   "latin": "Paracheirodon innesi",
+   "category": "Tetras",
+   "size": 3,
+   "tank": 60,
+   "group": 6,
+   "temp": [
+    22,
+    26
+   ],
+   "ph": [
+    6.0,
+    7.5
+   ],
+   "dgh": [
+    1,
+    10
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/neon-tetra",
+   "care": "/care-guides/neon-tetra",
+   "note": "Needs at least 60L horizontal swimming length; temperature range (22-26°C) sits slightly cooler than a warm 26-28°C Betta setup."
+  },
+  {
+   "id": "panda-corydoras",
+   "name": "Panda Corydoras",
+   "latin": "Corydoras panda",
+   "category": "Catfish",
+   "size": 5,
+   "tank": 60,
+   "group": 6,
+   "temp": [
+    20,
+    25
+   ],
+   "ph": [
+    6.0,
+    7.5
+   ],
+   "dgh": [
+    2,
+    12
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/corydoras",
+   "care": "/panda-corydoras-uk",
+   "note": "Prefers cooler water (20-25°C) than a typical warm Betta aquarium (24-28°C); check temperature overlap carefully."
+  },
+  {
+   "id": "pearl-gourami",
+   "name": "Pearl Gourami",
+   "latin": "Trichopodus leerii",
+   "category": "Labyrinth",
+   "size": 12,
+   "tank": 100,
+   "group": 2,
+   "temp": [
+    24,
+    28
+   ],
+   "ph": [
+    6.0,
+    7.5
+   ],
+   "dgh": [
+    2,
+    15
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/gouramis-labyrinth",
+   "care": null,
+   "note": "Avoid housing other labyrinth fish (gouramis) with male Bettas due to surface-territory rivalry."
+  },
+  {
+   "id": "platy",
+   "name": "Platy",
+   "latin": "Xiphophorus maculatus",
+   "category": "Livebearers",
+   "size": 5,
+   "tank": 60,
+   "group": 3,
+   "temp": [
+    22,
+    27
+   ],
+   "ph": [
+    7.0,
+    8.2
+   ],
+   "dgh": [
+    10,
+    25
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/platy-fish",
+   "care": "/care-guides/platy-fish",
+   "note": "Hard-water livebearer (10-25 dGH) well suited to hard UK tap water; bright colour morphs can attract Betta chasing."
+  },
+  {
+   "id": "rummy-nose-tetra",
+   "name": "Rummy Nose Tetra",
+   "latin": "Hemigrammus rhodostomus",
+   "category": "Tetras",
+   "size": 5,
+   "tank": 80,
+   "group": 6,
+   "temp": [
+    23,
+    28
+   ],
+   "ph": [
+    5.5,
+    7.0
+   ],
+   "dgh": [
+    2,
+    8
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/tetras",
+   "care": null,
+   "note": "Active soft-water swimmer needing 80L+ length; sensitive to unstable water chemistry."
+  },
+  {
+   "id": "sterbai-corydoras",
+   "name": "Sterba's Corydoras",
+   "latin": "Corydoras sterbai",
+   "category": "Catfish",
+   "size": 7,
+   "tank": 80,
+   "group": 6,
+   "temp": [
+    23,
+    28
+   ],
+   "ph": [
+    6.0,
+    7.6
+   ],
+   "dgh": [
+    2,
+    15
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/corydoras",
+   "care": "/care-guides/corydoras",
+   "note": "Warm-tolerant Corydoras (23-28°C) suited to 80L+ planted community tanks with soft sand substrate."
+  },
+  {
+   "id": "swordtail",
+   "name": "Swordtail",
+   "latin": "Xiphophorus hellerii",
+   "category": "Livebearers",
+   "size": 12,
+   "tank": 100,
+   "group": 3,
+   "temp": [
+    22,
+    28
+   ],
+   "ph": [
+    7.0,
+    8.2
+   ],
+   "dgh": [
+    10,
+    25
+   ],
+   "temperament": "peaceful",
+   "shop": "/shop/swordtail",
+   "care": "/green-swordtail-uk",
+   "note": "Active 12 cm hard-water swimmer requiring 100L+; too boisterous for long-finned Bettas."
+  }
+ ],
+ "sameSpecies": {
+  "betta": {
+   "verdict": "avoid",
+   "summary": "Keep one male Betta splendens per aquarium. OATA and RSPCA warn that two males fight and can be severely injured or killed; extra space and plants do not make male cohabitation safe."
+  },
+  "bristlenose-pleco": {
+   "verdict": "risky",
+   "summary": "OATA allows a Bristlenose Pleco alone, in pairs or small groups, usually with at most one mature male per group because mature males compete for caves. Plan separate refuges and a separation option."
+  },
+  "german-blue-ram": {
+   "verdict": "risky",
+   "summary": "Two sexed German Blue Rams are not automatically a compatible pair; rams form territorial pairs, so plan cover and a separation option."
+  },
+  "angelfish": {
+   "verdict": "risky",
+   "summary": "OATA advises a pair or group at minimum, but two randomly chosen angelfish are not automatically compatible; adults form hierarchies and breeding intensifies territorial aggression."
+  },
+  "guppy": {
+   "verdict": "good",
+   "summary": "Social livebearer: OATA advises at least 3 (conservative house guidance 5+ where tank capacity and sex plan allow), with 2 females per male if mixing sexes."
+  },
+  "platy": {
+   "verdict": "good",
+   "summary": "Social livebearer: OATA advises at least 3 platies, starting with 2 females per male if mixing sexes."
+  },
+  "molly": {
+   "verdict": "good",
+   "summary": "Social livebearer: OATA advises at least 3 mollies, starting with 2 females per male if mixing sexes."
+  }
+ },
+ "bands": [
+  {
+   "label": "Soft",
+   "maxMg": 100
+  },
+  {
+   "label": "Slightly hard",
+   "maxMg": 150
+  },
+  {
+   "label": "Moderately hard",
+   "maxMg": 200
+  },
+  {
+   "label": "Hard",
+   "maxMg": 300
+  },
+  {
+   "label": "Very hard",
+   "maxMg": null
+  }
+ ]
+}
