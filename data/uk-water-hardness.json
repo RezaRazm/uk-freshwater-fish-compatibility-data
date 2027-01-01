@@ -65,28 +65,28 @@
       "name": "Dwr Cymru Welsh Water",
       "region": "Most of Wales, Herefordshire, and parts of Deeside & Cheshire",
       "typical_dwi_profile": "Predominantly Soft to Moderately soft (local limestone pockets harder)",
-      "quality_lookup_url": "https://www.dwrcymru.com/en/my-account/water-quality"
+      "quality_lookup_url": "https://www.dwrcymru.com/en/help-advice/drinking-water-quality/water-hardness"
     },
     {
       "supplier_id": "ni-water",
       "name": "NI Water",
       "region": "Northern Ireland",
       "typical_dwi_profile": "Predominantly Soft to Slightly hard",
-      "quality_lookup_url": "https://www.niwater.com/water-quality/"
+      "quality_lookup_url": "https://www.niwater.com/about-your-water/drinking-water/water-quality-results"
     },
     {
       "supplier_id": "united-utilities",
       "name": "United Utilities",
       "region": "North West England (Cumbria, Lancashire, Greater Manchester, Merseyside, Cheshire)",
       "typical_dwi_profile": "Mostly Soft upland water; local borehole zones Moderately hard to Hard",
-      "quality_lookup_url": "https://www.unitedutilities.com/help-and-support/your-water-supply/your-water/water-hardness/"
+      "quality_lookup_url": "https://www.unitedutilities.com/help-and-support/your-water-supply/your-water/about-your-water/water-hardness/"
     },
     {
       "supplier_id": "northumbrian-water",
       "name": "Northumbrian Water",
       "region": "North East England",
       "typical_dwi_profile": "Soft to Moderately hard (varies by river vs groundwater zone)",
-      "quality_lookup_url": "https://www.nwl.co.uk/services/water/water-quality/"
+      "quality_lookup_url": "https://www.nwl.co.uk/help-and-support/water/water-quality/"
     },
     {
       "supplier_id": "yorkshire-water",
@@ -128,28 +128,28 @@
       "name": "Anglian Water",
       "region": "East of England (Norfolk, Suffolk, Essex, Cambridgeshire, Lincolnshire, Northamptonshire)",
       "typical_dwi_profile": "Predominantly Hard to Very hard",
-      "quality_lookup_url": "https://www.anglianwater.co.uk/help-and-advice/water-care/water-hardness/"
+      "quality_lookup_url": "https://www.anglianwater.co.uk/help-and-advice/drinking-water-advice/hard-water"
     },
     {
       "supplier_id": "southern-water",
       "name": "Southern Water",
       "region": "Kent, Sussex, Hampshire, Isle of Wight",
       "typical_dwi_profile": "Predominantly Hard to Very hard (chalk aquifers)",
-      "quality_lookup_url": "https://www.southernwater.co.uk/help-and-support/water-quality/water-hardness/"
+      "quality_lookup_url": "https://www.southernwater.co.uk/help-and-support/hard-water-checker-and-full-water-quality-report/"
     },
     {
       "supplier_id": "south-east-water",
       "name": "South East Water",
       "region": "Parts of Kent, Sussex, Surrey, Hampshire, Berkshire",
       "typical_dwi_profile": "Mostly Moderately hard to Very hard",
-      "quality_lookup_url": "https://www.southeastwater.co.uk/my-water-supply/water-quality/water-hardness/"
+      "quality_lookup_url": "https://www.southeastwater.co.uk/help/water-supply/water-hardness/"
     },
     {
       "supplier_id": "affinity-water",
       "name": "Affinity Water",
       "region": "Hertfordshire, Bedfordshire, Buckinghamshire, Surrey, parts of North/West London & Kent",
       "typical_dwi_profile": "Predominantly Hard to Very hard",
-      "quality_lookup_url": "https://www.affinitywater.co.uk/my-water/water-quality"
+      "quality_lookup_url": "https://www.affinitywater.co.uk/water-quality"
     }
   ]
 }

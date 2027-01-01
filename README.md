@@ -117,7 +117,7 @@ python3 scripts/validate.py betta harlequin-rasbora
 python3 scripts/validate.py betta betta
 ```
 
-Since `v1.2.0`, the pair check also compares hardness, flags shrimp kept with cichlids and applies each species' Betta note. It is stricter than before: a Neon Tetra and a Molly, which share no hardness range, now come back as `risky`. The species and hardness figures have not changed.
+Since `v1.2.0`, the pair check also compares hardness, flags shrimp kept with cichlids and applies each species' Betta note. It is stricter than before: a Neon Tetra and a Molly, which share no hardness range, now come back as `risky`. The species and hardness figures have not changed. Eight water-company links were updated on 1 January 2027 because the companies had moved those pages.
 
 ---
 
