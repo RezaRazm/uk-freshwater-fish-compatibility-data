@@ -40,6 +40,8 @@ Use these free browser tools from the [Tropical Fish Co Free Aquarium Tools hub]
 | [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
 | [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, `°dGH` overlap, size ratio, temperament), cautions for Bettas and for shrimp with cichlids, and OATA/RSPCA-aligned same-species rules. |
 | [`data/axolotl-discus-reference.json`](data/axolotl-discus-reference.json) | Separate reference for the axolotl and discus, with the care sheet behind every figure. Not part of the 22 species. |
+| [`data/charts/tank-size-temperature.csv`](data/charts/tank-size-temperature.csv) | Smallest tank and temperature for 24 animals, as plotted in the tank size chart below. |
+| [`data/charts/betta-discus-guppy-water.csv`](data/charts/betta-discus-guppy-water.csv) | Temperature, pH and hardness for betta, discus and guppy, with the water all three share. |
 | [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
 | [`mcp/`](mcp/) | Model Context Protocol server, so an AI assistant can look up these species, check a pair and match a tap-water reading. Runs offline with no dependencies. |
 | [`.zenodo.json`](.zenodo.json) | Structured CERN Zenodo DOI archival metadata (`v1.2.0`) with tool & reference links. |
@@ -146,7 +148,12 @@ Since `v1.2.0`, the pair check also compares hardness, flags shrimp kept with ci
 
 ## Interactive Benchmarks, Archival DOI & Official Range
 
-- **Interactive Data Visualisation (Salesforce Tableau Public):** [UK Freshwater Tropical Fish Tank Size & Water Hardness Benchmarks 2026](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1)
+- **Interactive charts on Tableau Public:**
+  - [Tank size and water hardness for 22 species](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKFreshwaterTropicalFishTankSizeandWaterHardness2026/Sheet1)
+  - [UK tap water hardness for betta, guppy, discus and axolotl](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKTapWaterHardnessRangesforBettaGuppyDiscusandAxolotl/UKwaterhardnessranges)
+  - [Tank size and temperature for 24 animals](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKAquariumTankSizeandTemperatureGuideAxolotlDiscusBettaGuppyand20More/Tanksizeandtemperature)
+  - [Betta, discus and guppy water chemistry: temperature, pH and GH](https://public.tableau.com/app/profile/tropical.fish.co/viz/UKBettaDiscusandGuppyWaterChemistryComparisonTemperaturepHandGH/Waterchemistrycomparison)
+- **Related UK guides:** [Discus](https://tropicalfishco.co.uk/shop/discus), [guppies](https://tropicalfishco.co.uk/shop/guppy), [bettas](https://tropicalfishco.co.uk/shop/betta), [axolotls](https://tropicalfishco.co.uk/shop/axolotl)
 - **CERN Zenodo Archival DOI (`v1.1.0` · `10.5281/zenodo.25760252`):** [https://zenodo.org/records/25760252](https://zenodo.org/records/25760252)
 - **Official UK Freshwater Tropical Fish Range:** [https://tropicalfishco.co.uk/tropical-fish-for-sale-uk](https://tropicalfishco.co.uk/tropical-fish-for-sale-uk)
 - **UK Delivery & Live Arrival Guarantee:** [https://tropicalfishco.co.uk/delivery](https://tropicalfishco.co.uk/delivery)

@@ -1,0 +1,25 @@
+Water warmth,Animal,Smallest tank litres,Scientific name,Company,Source
+"1 Cool, from 16°C",Axolotl (16 to 18°C),100,Ambystoma mexicanum,"best housed alone, never with fish. Never above 24°C","Tank: OATA, Sept 2022. Temperature: Royal Veterinary College, Dec 2024"
+2 From 18 to 21°C,Cherry Shrimp (18 to 28°C),20,Neocaridina davidi,at least 10 together,Open dataset uk-freshwater-fish-compatibility-data
+2 From 18 to 21°C,Amano Shrimp (18 to 27°C),40,Caridina multidentata,at least 5 together,Open dataset uk-freshwater-fish-compatibility-data
+2 From 18 to 21°C,Panda Corydoras (20 to 25°C),60,Corydoras panda,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Ember Tetra (23 to 29°C),40,Hyphessobrycon amandae,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Guppy (22 to 28°C),40,Poecilia reticulata,at least 3 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Neon Tetra (22 to 26°C),60,Paracheirodon innesi,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Cardinal Tetra (23 to 27°C),60,Paracheirodon axelrodi,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Harlequin Rasbora (22 to 27°C),60,Trigonostigma heteromorpha,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Platy (22 to 27°C),60,Xiphophorus maculatus,at least 3 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Rummy Nose Tetra (23 to 28°C),80,Hemigrammus rhodostomus,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Bronze Corydoras (22 to 27°C),80,Corydoras aeneus,at least 4 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Sterba's Corydoras (23 to 28°C),80,Corydoras sterbai,at least 6 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Swordtail (22 to 28°C),100,Xiphophorus hellerii,at least 3 together,Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Bristlenose Pleco (22 to 27°C),100,Ancistrus sp.,"one, or a small group with one mature male",Open dataset uk-freshwater-fish-compatibility-data
+3 From 22 to 23°C,Electric Blue Acara (22 to 28°C),200,Andinoacara pulcher,kept singly,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Betta (male) (24 to 28°C),20,Betta splendens,kept singly,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Chili Rasbora (24 to 28°C),30,Boraras brigittae,at least 8 together,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Molly (24 to 28°C),80,Poecilia sphenops,at least 3 together,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Kuhli Loach (24 to 28°C),80,Pangio kuhlii,at least 5 together,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Pearl Gourami (24 to 28°C),100,Trichopodus leerii,at least 2 together,Open dataset uk-freshwater-fish-compatibility-data
+4 From 24 to 25°C,Angelfish (24 to 29°C),200,Pterophyllum scalare,at least 2 together,Open dataset uk-freshwater-fish-compatibility-data
+"5 Warmest, from 26°C",German Blue Ram (26 to 30°C),80,Mikrogeophagus ramirezi,at least 2 together,Open dataset uk-freshwater-fish-compatibility-data
+"5 Warmest, from 26°C","Discus, group of six (26 to 30°C)",300,Symphysodon species,"a group of five or more, 50 litres for each adult","OATA, Sept 2022"

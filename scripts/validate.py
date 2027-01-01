@@ -13,6 +13,7 @@ SPECIES_CSV = ROOT / "data" / "species.csv"
 RULES_JSON = ROOT / "data" / "compatibility-rules.json"
 HARDNESS_JSON = ROOT / "data" / "uk-water-hardness.json"
 HARDNESS_CSV = ROOT / "data" / "uk-water-hardness.csv"
+CHARTS = ROOT / "data" / "charts"
 
 SPECIES_COLUMNS = [
     "id",
@@ -147,6 +148,32 @@ def validate_reference():
     return len(by_id)
 
 
+def validate_charts(species):
+    """Check the two chart files still agree with species.json and the reference file."""
+    reference = {row["id"]: row for row in json.loads(REFERENCE_JSON.read_text(encoding="utf-8"))["animals"]}
+    with (CHARTS / "tank-size-temperature.csv").open(encoding="utf-8", newline="") as handle:
+        tanks = {row["Animal"]: float(row["Smallest tank litres"]) for row in csv.DictReader(handle)}
+    expected = {f"{r['common_name']} ({r['temp_c_min']} to {r['temp_c_max']}°C)": r["min_tank_litres"] for r in species}
+    axolotl, discus = reference["axolotl"], reference["discus"]
+    expected[f"Axolotl ({axolotl['temp_c_min']} to {axolotl['temp_c_max']}°C)"] = axolotl["min_tank_litres"]
+    expected[f"Discus, group of six ({discus['temp_c_min']} to {discus['temp_c_max']}°C)"] = discus["min_tank_litres"]
+    assert tanks == expected, "tank-size-temperature.csv does not match the data files"
+
+    by_id = {row["id"]: row for row in species}
+    fish = {"Betta (male)": by_id["betta"], "Guppy": by_id["guppy"], "Discus": discus}
+    columns = {"Temperature °C": "temp_c", "pH level": "ph", "Hardness dGH": "hardness_dgh"}
+    with (CHARTS / "betta-discus-guppy-water.csv").open(encoding="utf-8", newline="") as handle:
+        bars = {(row["Fish"], row["Bar part"]): row for row in csv.DictReader(handle)}
+    for column, field in columns.items():
+        ranges = {name: (row[f"{field}_min"], row[f"{field}_max"]) for name, row in fish.items()}
+        ranges["Water all three share"] = (max(r[0] for r in ranges.values()), min(r[1] for r in ranges.values()))
+        for name, (low, high) in ranges.items():
+            start = float(bars[name, "Too low"][column])
+            assert start == low, f"{name} {column} starts at {start}, expected {low}"
+            assert abs(start + float(bars[name, "Suitable range"][column]) - high) < 0.01, f"{name} {column} top"
+    return 2
+
+
 def write_csvs(species, hardness):
     with SPECIES_CSV.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=SPECIES_COLUMNS, extrasaction="ignore")
@@ -216,10 +243,11 @@ def validate():
     assert "molly" in very_hard_ids and "platy" in very_hard_ids
 
     reference_count = validate_reference()
+    chart_count = validate_charts(species)
     write_csvs(species, hardness)
     print(
         f"OK: validated {len(species)} species, {len(bands)} DWI hardness bands, "
-        f"{len(hardness['uk_water_suppliers'])} UK water suppliers, {reference_count} reference animals; "
+        f"{len(hardness['uk_water_suppliers'])} UK water suppliers, {reference_count} reference animals, {chart_count} chart files; "
         f"wrote {SPECIES_CSV.name} & {HARDNESS_CSV.name}."
     )
 

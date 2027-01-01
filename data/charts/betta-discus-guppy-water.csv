@@ -1,0 +1,9 @@
+Fish,Ranges,Bar part,Temperature °C,pH level,Hardness dGH,Company,Source
+Betta (male),"24 to 28°C, pH 6.5 to 7.5, 3 to 12 dGH",Too low,24,6.5,3,One male per tank,Open dataset uk-freshwater-fish-compatibility-data
+Betta (male),"24 to 28°C, pH 6.5 to 7.5, 3 to 12 dGH",Suitable range,4,1,9,One male per tank,Open dataset uk-freshwater-fish-compatibility-data
+Discus,"26 to 30°C, pH 6.0 to 7.5, 4 to 12 dGH",Too low,26,6.0,4,"Five or more together, 50 litres for each adult","OATA discus care sheet, Sept 2022"
+Discus,"26 to 30°C, pH 6.0 to 7.5, 4 to 12 dGH",Suitable range,4,1.5,8,"Five or more together, 50 litres for each adult","OATA discus care sheet, Sept 2022"
+Guppy,"22 to 28°C, pH 6.8 to 8.0, 8 to 20 dGH",Too low,22,6.8,8,Three or more together. Never with a betta,Open dataset uk-freshwater-fish-compatibility-data
+Guppy,"22 to 28°C, pH 6.8 to 8.0, 8 to 20 dGH",Suitable range,6,1.2,12,Three or more together. Never with a betta,Open dataset uk-freshwater-fish-compatibility-data
+Water all three share,"26 to 28°C, pH 6.8 to 7.5, 8 to 12 dGH",Too low,26,6.8,8,Shared water does not make them tank mates,Worked out from the three rows above
+Water all three share,"26 to 28°C, pH 6.8 to 7.5, 8 to 12 dGH",Suitable range,2,0.7,4,Shared water does not make them tank mates,Worked out from the three rows above
