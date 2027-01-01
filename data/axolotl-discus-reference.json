@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0.0",
+  "title": "Axolotl and discus water reference for UK keepers",
+  "scope": "Kept apart from species.json because the 22 species there use a community-tank model that does not suit either animal. Ranges are copied from the named care sheets, not estimated.",
+  "animals": [
+    {
+      "id": "axolotl",
+      "common_name": "Axolotl",
+      "scientific_name": "Ambystoma mexicanum",
+      "group": "Amphibian",
+      "temp_c_min": 16,
+      "temp_c_max": 18,
+      "temp_c_never_above": 24,
+      "ph_min": 7.4,
+      "ph_max": 7.6,
+      "hardness_dgh_min": 8,
+      "hardness_dgh_max": 18,
+      "adult_size_cm_min": 25,
+      "adult_size_cm_max": 30,
+      "min_tank_litres": 100,
+      "company": "Best housed alone. Species-only: never with fish.",
+      "wider_trade_range": "OATA gives 10 to 22 C and pH 7.0 to 8.0. The narrower Royal Veterinary College target is used above.",
+      "field_sources": {
+        "temperature": "rvc-axolotl-2024",
+        "ph": "rvc-axolotl-2024",
+        "adult_size": "rvc-axolotl-2024",
+        "hardness": "oata-axolotl-2022",
+        "tank": "oata-axolotl-2022"
+      },
+      "reference_url": "https://tropicalfishco.co.uk/shop/axolotl"
+    },
+    {
+      "id": "discus",
+      "common_name": "Discus",
+      "scientific_name": "Symphysodon species",
+      "group": "Cichlid",
+      "temp_c_min": 26,
+      "temp_c_max": 30,
+      "temp_c_never_above": null,
+      "ph_min": 6.0,
+      "ph_max": 7.5,
+      "hardness_dgh_min": 4,
+      "hardness_dgh_max": 12,
+      "adult_size_cm_min": null,
+      "adult_size_cm_max": 20,
+      "min_tank_litres": 300,
+      "company": "A group of five or more. Allow 50 litres for each adult, or about 300 litres for six.",
+      "wider_trade_range": null,
+      "field_sources": {
+        "temperature": "oata-discus-2022",
+        "ph": "oata-discus-2022",
+        "adult_size": "oata-discus-2022",
+        "hardness": "oata-discus-2022",
+        "tank": "oata-discus-2022"
+      },
+      "reference_url": "https://tropicalfishco.co.uk/shop/discus"
+    }
+  ],
+  "never_together": {
+    "ids": ["axolotl", "discus"],
+    "reason": "An axolotl should never be above 24 C and discus start at 26 C, so no single temperature suits both."
+  },
+  "sources": {
+    "rvc-axolotl-2024": {
+      "publisher": "Royal Veterinary College, Beaumont Sainsbury Animal Hospital",
+      "reviewed": "2024-12",
+      "url": "https://rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Axolotl%20care%20sheet%202024%20jh.pdf"
+    },
+    "oata-axolotl-2022": {
+      "publisher": "Ornamental Aquatic Trade Association",
+      "reviewed": "2022-09",
+      "url": "https://ornamentalfish.org/wp-content/uploads/Aquatic-frogs-and-axolotls-Sept-2022.pdf"
+    },
+    "oata-discus-2022": {
+      "publisher": "Ornamental Aquatic Trade Association",
+      "reviewed": "2022-09",
+      "url": "https://ornamentalfish.org/wp-content/uploads/Discus-Sept-2022.pdf"
+    }
+  }
+}

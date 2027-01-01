@@ -39,6 +39,7 @@ Use these free browser tools from the [Tropical Fish Co Free Aquarium Tools hub]
 | [`data/uk-water-hardness.json`](data/uk-water-hardness.json) | Official UK DWI 5-band hardness scale (`mg/L CaCO3` & exact `°dGH` conversions via `17.848`) + 14 UK regional water-company lookup URLs. |
 | [`data/uk-water-hardness.csv`](data/uk-water-hardness.csv) | Flat UTF-8 CSV mapping each official DWI hardness band to overlapping compatible species IDs from `species.json`. |
 | [`data/compatibility-rules.json`](data/compatibility-rules.json) | Pairwise compatibility thresholds (`°C` overlap, pH overlap, `°dGH` overlap, size ratio, temperament), cautions for Bettas and for shrimp with cichlids, and OATA/RSPCA-aligned same-species rules. |
+| [`data/axolotl-discus-reference.json`](data/axolotl-discus-reference.json) | Separate reference for the axolotl and discus, with the care sheet behind every figure. Not part of the 22 species. |
 | [`scripts/validate.py`](scripts/validate.py) | Pure Python 3.9+ validator, CSV generator, pairwise checker, and `--hardness <dGH>` lookup CLI. |
 | [`mcp/`](mcp/) | Model Context Protocol server, so an AI assistant can look up these species, check a pair and match a tap-water reading. Runs offline with no dependencies. |
 | [`.zenodo.json`](.zenodo.json) | Structured CERN Zenodo DOI archival metadata (`v1.2.0`) with tool & reference links. |
@@ -90,6 +91,28 @@ See [`data/uk-water-hardness.json`](data/uk-water-hardness.json) for direct post
 | Pearl Gourami | *Trichopodus leerii* | 12 cm | 100 L | 2 | 24–28 | 6.0–7.5 | 2–15 | Peaceful | 1.8 |
 | Angelfish | *Pterophyllum scalare* | 15 cm | 200 L | 2 | 24–29 | 6.0–7.5 | 3–15 | Semi-aggressive | 2.5 |
 | Electric Blue Acara | *Andinoacara pulcher* | 18 cm | 200 L | 1 | 22–28 | 6.5–7.5 | 5–20 | Semi-aggressive | 3.0 |
+
+---
+
+## Axolotl and Discus Water Reference
+
+These two are kept apart from the 22 species because neither suits an ordinary community tank. Every figure is copied from a named UK care sheet.
+
+| | Axolotl (*Ambystoma mexicanum*) | Discus (*Symphysodon* species) |
+|---|---|---|
+| Temperature | 16–18°C, never above 24°C | 26–30°C |
+| pH | 7.4–7.6 | 6.0–7.5 |
+| Hardness | 8–18 °dGH | 4–12 °dGH |
+| Adult size | 25–30 cm | Up to 20 cm |
+| Tank | At least 100 litres | About 300 litres for six (50 litres each) |
+| Company | Best housed alone, never with fish | A group of five or more |
+| UK guide | [Axolotls in the UK](https://tropicalfishco.co.uk/shop/axolotl) | [Discus in the UK](https://tropicalfishco.co.uk/shop/discus) |
+
+**Never keep them together.** An axolotl should never be above 24°C and discus start at 26°C, so no single temperature suits both.
+
+**What this means for UK tap water.** Axolotls match moderately hard and hard water. Discus match slightly hard to moderately hard water, and very hard water (over 16.8 °dGH) is outside their range. Test the water at your own tap first.
+
+Sources: [Royal Veterinary College axolotl care sheet, December 2024](https://rvc.ac.uk/Media/Default/Beaumont%20Sainsbury%20Animal%20Hospital/EXOTICS/Animal%20Care%20Factsheets/Axolotl%20care%20sheet%202024%20jh.pdf) (axolotl temperature, pH and size), [OATA aquatic frogs and axolotls, September 2022](https://ornamentalfish.org/wp-content/uploads/Aquatic-frogs-and-axolotls-Sept-2022.pdf) (axolotl hardness and tank), [OATA discus, September 2022](https://ornamentalfish.org/wp-content/uploads/Discus-Sept-2022.pdf).
 
 ---
 

@@ -8,6 +8,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 SPECIES_JSON = ROOT / "data" / "species.json"
+REFERENCE_JSON = ROOT / "data" / "axolotl-discus-reference.json"
 SPECIES_CSV = ROOT / "data" / "species.csv"
 RULES_JSON = ROOT / "data" / "compatibility-rules.json"
 HARDNESS_JSON = ROOT / "data" / "uk-water-hardness.json"
@@ -129,6 +130,23 @@ def check_pair(a, b, rules):
     return verdict, reasons
 
 
+def validate_reference():
+    """Check the separate axolotl and discus file: sane ranges, a source for every figure, never one shared tank."""
+    data = json.loads(REFERENCE_JSON.read_text(encoding="utf-8"))
+    by_id = {row["id"]: row for row in data["animals"]}
+    assert set(by_id) == {"axolotl", "discus"}
+    for row in by_id.values():
+        assert row["temp_c_min"] < row["temp_c_max"]
+        assert row["ph_min"] < row["ph_max"]
+        assert row["hardness_dgh_min"] < row["hardness_dgh_max"]
+        assert set(row["field_sources"]) == {"temperature", "ph", "adult_size", "hardness", "tank"}
+        assert set(row["field_sources"].values()) <= set(data["sources"])
+        assert row["reference_url"] == f"https://tropicalfishco.co.uk/shop/{row['id']}"
+    assert by_id["axolotl"]["temp_c_never_above"] < by_id["discus"]["temp_c_min"]
+    assert set(data["never_together"]["ids"]) == set(by_id)
+    return len(by_id)
+
+
 def write_csvs(species, hardness):
     with SPECIES_CSV.open("w", encoding="utf-8", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=SPECIES_COLUMNS, extrasaction="ignore")
@@ -197,10 +215,12 @@ def validate():
     assert "chili-rasbora" not in very_hard_ids
     assert "molly" in very_hard_ids and "platy" in very_hard_ids
 
+    reference_count = validate_reference()
     write_csvs(species, hardness)
     print(
         f"OK: validated {len(species)} species, {len(bands)} DWI hardness bands, "
-        f"{len(hardness['uk_water_suppliers'])} UK water suppliers; wrote {SPECIES_CSV.name} & {HARDNESS_CSV.name}."
+        f"{len(hardness['uk_water_suppliers'])} UK water suppliers, {reference_count} reference animals; "
+        f"wrote {SPECIES_CSV.name} & {HARDNESS_CSV.name}."
     )
 
 
