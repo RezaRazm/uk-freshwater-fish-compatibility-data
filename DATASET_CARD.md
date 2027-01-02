@@ -73,3 +73,8 @@ Maintained by the editorial team at [Tropical Fish Co](https://tropicalfishco.co
 - **Citation:** See `CITATION.cff` (`v1.2.0`)
 - **Maintainer:** Tropical Fish Co Ltd (Companies House `17470687`, registered office `128 City Road, London, EC1V 2NX`, post only — no walk-in shop or customer collection)
 - **Public Contact:** `hello@tropicalfishco.co.uk` | `+44 7414 129920`
+
+## Priority UK Freshwater Species Hubs & Interactive Explorer
+- **Interactive Web Explorer:** https://rezarazm.github.io/uk-freshwater-fish-compatibility-data/
+- **UK Tropical Fish Catalogue:** https://tropicalfishco.co.uk/tropical-fish-for-sale-uk
+- **Key Species Hubs:** [Angelfish](https://tropicalfishco.co.uk/shop/angelfish) · [Betta](https://tropicalfishco.co.uk/shop/betta) · [Guppy](https://tropicalfishco.co.uk/shop/guppy) · [Axolotl](https://tropicalfishco.co.uk/shop/axolotl) · [Discus](https://tropicalfishco.co.uk/shop/discus)

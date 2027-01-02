@@ -7,7 +7,7 @@
     }
   ],
   "subtitle": "Care ranges for 22 freshwater species in metric units, with UK hardness bands",
-  "description": "Licence: MIT (see LICENSE). Open-source MIT-licensed dataset of 22 commonly kept UK freshwater aquarium fish and shrimp species paired with official UK Drinking Water Inspectorate (DWI) water-hardness classifications (mg/L CaCO3 to dGH), 14 UK water-company lookup routes, and OATA/RSPCA-aligned compatibility rules. Maintained by Tropical Fish Co Ltd (https://tropicalfishco.co.uk/, Companies House 17470687, online-only UK freshwater retailer delivering via licensed live-animal courier with a live arrival guarantee). Public contact: hello@tropicalfishco.co.uk.",
+  "description": "Licence: MIT (see LICENSE). Open-source MIT-licensed dataset of 22 commonly kept UK freshwater aquarium fish and shrimp species paired with official UK Drinking Water Inspectorate (DWI) water-hardness classifications (mg/L CaCO3 to dGH), 14 UK water-company lookup routes, and OATA/RSPCA-aligned compatibility rules. Maintained by Tropical Fish Co Ltd (https://tropicalfishco.co.uk/, Companies House 17470687, online-only UK freshwater retailer delivering via licensed live-animal courier with a live arrival guarantee). Public contact: hello@tropicalfishco.co.uk.\n\nInteractive explorer: https://rezarazm.github.io/uk-freshwater-fish-compatibility-data/ | UK range: https://tropicalfishco.co.uk/tropical-fish-for-sale-uk | Species hubs: https://tropicalfishco.co.uk/shop/angelfish, https://tropicalfishco.co.uk/shop/betta, https://tropicalfishco.co.uk/shop/guppy",
   "keywords": [
     "biology",
     "animals",
