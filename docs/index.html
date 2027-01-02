@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UK Freshwater Aquarium Fish Compatibility &amp; DWI Tap-Water Hardness Explorer</title>
+  <meta name="description" content="Open MIT-licensed UK freshwater aquarium species parameters (22 community fish &amp; shrimp, plus axolotl and discus reference) matched to official UK Drinking Water Inspectorate (DWI) tap-water hardness bands.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://rezarazm.github.io/uk-freshwater-fish-compatibility-data/">
+  <style>
+    :root { --bg:#f7fafc; --card:#ffffff; --ink:#0f2438; --muted:#4a6074; --line:#d8e3ec; --accent:#0b5fa5; --soft:#e9f3fb; }
+    * { box-sizing:border-box; }
+    body { margin:0; font:15px/1.6 system-ui,-apple-system,Segoe UI,Roboto,sans-serif; color:var(--ink); background:var(--bg); }
+    main { max-width:1080px; margin:0 auto; padding:28px 18px 56px; }
+    header { background:var(--ink); color:#fff; padding:28px 24px; border-radius:14px; margin-bottom:22px; }
+    header h1 { margin:0 0 8px; font-size:clamp(1.4rem,2.8vw,2rem); line-height:1.2; }
+    header p { margin:0; color:#d7e7f5; max-width:78ch; }
+    header a { color:#8fd0ff; }
+    .card { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:18px; }
+    h2 { margin:0 0 10px; font-size:1.2rem; }
+    .controls { display:flex; flex-wrap:wrap; gap:14px; align-items:flex-end; background:var(--soft); padding:14px; border-radius:10px; margin-bottom:14px; }
+    .controls label { display:flex; flex-direction:column; font-size:13px; font-weight:600; gap:4px; }
+    .controls input, .controls select { padding:7px 10px; border:1px solid #b6cadb; border-radius:7px; font:inherit; background:#fff; }
+    .stat { font-weight:700; color:var(--accent); margin-left:auto; align-self:center; }
+    .table-wrap { overflow-x:auto; }
+    table { width:100%; border-collapse:collapse; font-size:14px; }
+    th, td { text-align:left; padding:9px 10px; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { background:#f0f5fa; font-weight:700; white-space:nowrap; }
+    tr.hidden { display:none; }
+    a { color:var(--accent); text-decoration:underline; text-underline-offset:3px; }
+    .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:12px; }
+    .pill { border:1px solid var(--line); border-radius:10px; padding:12px 14px; background:#fbfdff; }
+    .pill h3 { margin:0 0 4px; font-size:1rem; }
+    .pill p { margin:0; font-size:13.5px; color:var(--muted); }
+    ul.sup { columns:2 260px; padding-left:18px; margin:8px 0 0; font-size:14px; }
+    footer { font-size:13px; color:var(--muted); border-top:1px solid var(--line); padding-top:16px; margin-top:24px; }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>UK Freshwater Aquarium Fish &amp; Tap-Water Hardness Explorer</h1>
+    <p>Open MIT-licensed dataset of 22 UK freshwater community fish and shrimp species (plus separate axolotl and discus notes) paired with official UK Drinking Water Inspectorate (DWI) tap-water hardness bands. Maintained by <a href="https://tropicalfishco.co.uk/" rel="noopener">Tropical Fish Co</a> — raw JSON/CSV on <a href="https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data" rel="noopener">GitHub</a>.</p>
+  </header>
+
+  <section class="card">
+    <h2>Filter 22 Freshwater Species by Your UK Tap Water &amp; Tank Size</h2>
+    <div class="controls">
+      <label>Tap water hardness (°dGH)
+        <input id="dgh" type="number" min="0" max="30" step="0.5" placeholder="Any (e.g. 12)">
+      </label>
+      <label>Tank size (litres)
+        <input id="litres" type="number" min="10" max="500" step="5" placeholder="Any (e.g. 60)">
+      </label>
+      <label>Temperament
+        <select id="temp">
+          <option value="">All</option>
+          <option value="peaceful">Peaceful</option>
+          <option value="semi-aggressive">Semi-aggressive</option>
+        </select>
+      </label>
+      <div class="stat" id="count">Showing 22 of 22 species</div>
+    </div>
+    <div class="table-wrap">
+      <table id="sp-table">
+        <thead>
+          <tr><th>Species</th><th>Group</th><th>Adult</th><th>Min Tank</th><th>Group</th><th>Temp</th><th>pH</th><th>Hardness</th><th>Temperament</th></tr>
+        </thead>
+        <tbody>
+          <tr data-dgh-min="1" data-dgh-max="10" data-tank="60" data-temp="peaceful"><td><strong>Neon Tetra</strong><br><small><em>Paracheirodon innesi</em></small></td><td>Tetras</td><td>3 cm</td><td>60 L</td><td>6+</td><td>22–26 °C</td><td>6.0–7.5</td><td>1–10 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="1" data-dgh-max="10" data-tank="60" data-temp="peaceful"><td><strong>Cardinal Tetra</strong><br><small><em>Paracheirodon axelrodi</em></small></td><td>Tetras</td><td>5 cm</td><td>60 L</td><td>6+</td><td>23–27 °C</td><td>5.5–7.0</td><td>1–10 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="1" data-dgh-max="10" data-tank="40" data-temp="peaceful"><td><strong>Ember Tetra</strong><br><small><em>Hyphessobrycon amandae</em></small></td><td>Tetras</td><td>2 cm</td><td>40 L</td><td>6+</td><td>23–29 °C</td><td>5.5–7.0</td><td>1–10 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="2" data-dgh-max="8" data-tank="80" data-temp="peaceful"><td><strong>Rummy Nose Tetra</strong><br><small><em>Hemigrammus rhodostomus</em></small></td><td>Tetras</td><td>5 cm</td><td>80 L</td><td>6+</td><td>23–28 °C</td><td>5.5–7.0</td><td>2–8 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="2" data-dgh-max="15" data-tank="60" data-temp="peaceful"><td><strong>Harlequin Rasbora</strong><br><small><em>Trigonostigma heteromorpha</em></small></td><td>Rasboras</td><td>5 cm</td><td>60 L</td><td>6+</td><td>22–27 °C</td><td>6.0–7.5</td><td>2–15 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="1" data-dgh-max="5" data-tank="30" data-temp="peaceful"><td><strong>Chili Rasbora</strong><br><small><em>Boraras brigittae</em></small></td><td>Rasboras</td><td>2 cm</td><td>30 L</td><td>8+</td><td>24–28 °C</td><td>4.5–6.5</td><td>1–5 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="8" data-dgh-max="20" data-tank="40" data-temp="peaceful"><td><strong><a href="https://tropicalfishco.co.uk/shop/guppy" rel="noopener">Guppy</a></strong><br><small><em>Poecilia reticulata</em></small></td><td>Livebearers</td><td>4 cm</td><td>40 L</td><td>3+</td><td>22–28 °C</td><td>6.8–8.0</td><td>8–20 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="10" data-dgh-max="25" data-tank="60" data-temp="peaceful"><td><strong>Platy</strong><br><small><em>Xiphophorus maculatus</em></small></td><td>Livebearers</td><td>5 cm</td><td>60 L</td><td>3+</td><td>22–27 °C</td><td>7.0–8.2</td><td>10–25 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="12" data-dgh-max="30" data-tank="80" data-temp="peaceful"><td><strong>Molly</strong><br><small><em>Poecilia sphenops</em></small></td><td>Livebearers</td><td>8 cm</td><td>80 L</td><td>3+</td><td>24–28 °C</td><td>7.0–8.4</td><td>12–30 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="10" data-dgh-max="25" data-tank="100" data-temp="peaceful"><td><strong>Swordtail</strong><br><small><em>Xiphophorus hellerii</em></small></td><td>Livebearers</td><td>12 cm</td><td>100 L</td><td>3+</td><td>22–28 °C</td><td>7.0–8.2</td><td>10–25 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="2" data-dgh-max="20" data-tank="80" data-temp="peaceful"><td><strong>Bronze Corydoras</strong><br><small><em>Corydoras aeneus</em></small></td><td>Catfish</td><td>7 cm</td><td>80 L</td><td>4+</td><td>22–27 °C</td><td>6.0–8.0</td><td>2–20 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="2" data-dgh-max="12" data-tank="60" data-temp="peaceful"><td><strong>Panda Corydoras</strong><br><small><em>Corydoras panda</em></small></td><td>Catfish</td><td>5 cm</td><td>60 L</td><td>6+</td><td>20–25 °C</td><td>6.0–7.5</td><td>2–12 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="2" data-dgh-max="15" data-tank="80" data-temp="peaceful"><td><strong>Sterba&#x27;s Corydoras</strong><br><small><em>Corydoras sterbai</em></small></td><td>Catfish</td><td>7 cm</td><td>80 L</td><td>6+</td><td>23–28 °C</td><td>6.0–7.6</td><td>2–15 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="5" data-dgh-max="20" data-tank="100" data-temp="peaceful"><td><strong>Bristlenose Pleco</strong><br><small><em>Ancistrus sp.</em></small></td><td>Catfish</td><td>13 cm</td><td>100 L</td><td>1+</td><td>22–27 °C</td><td>6.5–7.8</td><td>5–20 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="3" data-dgh-max="12" data-tank="20" data-temp="semi-aggressive"><td><strong>Betta (male)</strong><br><small><em>Betta splendens</em></small></td><td>Labyrinth</td><td>6 cm</td><td>20 L</td><td>1+</td><td>24–28 °C</td><td>6.5–7.5</td><td>3–12 °dGH</td><td>semi-aggressive</td></tr><tr data-dgh-min="2" data-dgh-max="15" data-tank="100" data-temp="peaceful"><td><strong>Pearl Gourami</strong><br><small><em>Trichopodus leerii</em></small></td><td>Labyrinth</td><td>12 cm</td><td>100 L</td><td>2+</td><td>24–28 °C</td><td>6.0–7.5</td><td>2–15 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="1" data-dgh-max="8" data-tank="80" data-temp="peaceful"><td><strong>German Blue Ram</strong><br><small><em>Mikrogeophagus ramirezi</em></small></td><td>Cichlids</td><td>6 cm</td><td>80 L</td><td>2+</td><td>26–30 °C</td><td>5.5–7.0</td><td>1–8 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="5" data-dgh-max="20" data-tank="200" data-temp="semi-aggressive"><td><strong>Electric Blue Acara</strong><br><small><em>Andinoacara pulcher</em></small></td><td>Cichlids</td><td>18 cm</td><td>200 L</td><td>1+</td><td>22–28 °C</td><td>6.5–7.5</td><td>5–20 °dGH</td><td>semi-aggressive</td></tr><tr data-dgh-min="3" data-dgh-max="15" data-tank="200" data-temp="semi-aggressive"><td><strong><a href="https://tropicalfishco.co.uk/shop/angelfish" rel="noopener">Angelfish</a></strong><br><small><em>Pterophyllum scalare</em></small></td><td>Cichlids</td><td>15 cm</td><td>200 L</td><td>2+</td><td>24–29 °C</td><td>6.0–7.5</td><td>3–15 °dGH</td><td>semi-aggressive</td></tr><tr data-dgh-min="1" data-dgh-max="8" data-tank="80" data-temp="peaceful"><td><strong>Kuhli Loach</strong><br><small><em>Pangio kuhlii</em></small></td><td>Loaches</td><td>10 cm</td><td>80 L</td><td>5+</td><td>24–28 °C</td><td>5.5–7.0</td><td>1–8 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="4" data-dgh-max="14" data-tank="20" data-temp="peaceful"><td><strong>Cherry Shrimp</strong><br><small><em>Neocaridina davidi</em></small></td><td>Shrimp</td><td>3 cm</td><td>20 L</td><td>10+</td><td>18–28 °C</td><td>6.5–8.0</td><td>4–14 °dGH</td><td>peaceful</td></tr><tr data-dgh-min="5" data-dgh-max="15" data-tank="40" data-temp="peaceful"><td><strong>Amano Shrimp</strong><br><small><em>Caridina multidentata</em></small></td><td>Shrimp</td><td>5 cm</td><td>40 L</td><td>5+</td><td>18–27 °C</td><td>6.5–7.8</td><td>5–15 °dGH</td><td>peaceful</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p style="margin-top:12px;font-size:13.5px;color:#4a6074">Check pH and °dGH together with our free <a href="https://tropicalfishco.co.uk/tools/water-matcher" rel="noopener">UK water parameter matcher</a> or browse <a href="https://tropicalfishco.co.uk/tropical-fish-for-sale-uk" rel="noopener">tropical fish for sale UK</a>.</p>
+  </section>
+
+  <section class="card">
+    <h2>UK Species Hubs &amp; Specialist Notes</h2>
+    <div class="grid">
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/shop/guppy" rel="noopener">Guppy</a></h3>
+        <p>Hard-water livebearer (8–20 °dGH, 22–28 °C, 40L+); well suited to Southern &amp; Eastern England chalk tap water.</p>
+      </div>
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/shop/betta" rel="noopener">Betta</a></h3>
+        <p>Warm soft-to-moderately-hard labyrinth fish (24–28 °C, 2–15 °dGH, 25L+ solo; see the <a href="https://tropicalfishco.co.uk/betta-fish-tank-mates-uk" rel="noopener">Betta tank mates guide</a>).</p>
+      </div>
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/shop/angelfish" rel="noopener">Angelfish</a></h3>
+        <p>Tall-bodied cichlid needing deep tanks (120L+, 24–28 °C); see the <a href="https://tropicalfishco.co.uk/angelfish-types-uk" rel="noopener">angelfish varieties and fin types guide</a>.</p>
+      </div>
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/shop/axolotl" rel="noopener">Axolotl</a></h3>
+        <p>Coldwater amphibian (16–18 °C, species-only 90L+); kept separate from tropical fish. Data in <code>axolotl-discus-reference.json</code>.</p>
+      </div>
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/shop/discus" rel="noopener">Discus</a></h3>
+        <p>Warm soft-water shoaling cichlid (28–30 °C, 1–8 °dGH, 240L+ group); documented in <code>axolotl-discus-reference.json</code>.</p>
+      </div>
+      <div class="pill">
+        <h3><a href="https://tropicalfishco.co.uk/tools/stocking-calculator" rel="noopener">Stocking Calculator</a></h3>
+        <p>Check adult bioload and minimum shoal sizes in metric litres, or read the <a href="https://tropicalfishco.co.uk/blog/best-fish-for-60-litre-tank" rel="noopener">60-litre stocking guide</a>.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <h2>Official UK DWI Tap-Water Hardness Bands (mg/L CaCO3 → °dGH)</h2>
+    <p>Converted at <code>1 °dGH = 17.848 mg/L CaCO3</code> from Drinking Water Inspectorate (DWI) consumer bands. Always verify your own postcode supply and test tap water directly before stocking.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>DWI Band</th><th>mg/L CaCO3</th><th>Aquarium °dGH</th><th>UK Geology &amp; Aquarium Notes</th></tr></thead>
+        <tbody><tr><td><strong>Soft</strong></td><td>up to 100 mg/L</td><td>0.0–5.6 °dGH</td><td>Typical of granite, slate, and upland moorland catchments (much of Scotland, Wales, Northern Ireland, Cornwall/Devon, and parts of the North West). Favours soft-water tetras, rasboras, dwarf South American cichlids, and Kuhli loaches; monitor KH/pH stability carefully.</td></tr><tr><td><strong>Slightly hard</strong></td><td>100–150 mg/L</td><td>5.6–8.4 °dGH</td><td>Broad community overlap band across mixed UK catchments. Covers most common community tetras, rasboras, Bettas, Corydoras, and dwarf shrimp without chemical remineralisation.</td></tr><tr><td><strong>Moderately hard</strong></td><td>150–200 mg/L</td><td>8.4–11.2 °dGH</td><td>Common transitional UK supply (Midlands, parts of Yorkshire and the South West). Well suited to Bettas, Harlequin Rasboras, Guppies, Platies, Bristlenose Plecos, and Neocaridina shrimp.</td></tr><tr><td><strong>Hard</strong></td><td>200–300 mg/L</td><td>11.2–16.8 °dGH</td><td>Typical of limestone and chalk aquifers across large parts of Southern, Central, and Eastern England. Naturally suits hard-water livebearers (Guppies, Platies, Mollies, Swordtails) and adaptable catfish; very soft-water species (e.g. Chili Rasbora, German Blue Ram) require water-matching checks.</td></tr><tr><td><strong>Very hard</strong></td><td>> 300 mg/L</td><td>> 16.8 °dGH</td><td>Chalk-aquifer supplies across parts of London, Kent, Sussex, East Anglia, and Lincolnshire. Ideal for livebearers (Platies, Mollies, Swordtails, Guppies) and hard-water setups; soft-water blackwater species generally need measured RO blending rather than blind pH chemicals.</td></tr></tbody>
+      </table>
+    </div>
+    <h3 style="margin:16px 0 6px;font-size:1rem">14 UK Water-Company Postcode Quality Lookups</h3>
+    <ul class="sup"><li><a href="https://www.scottishwater.co.uk/your-home/your-water/water-quality" rel="noopener">Scottish Water</a> — Scotland</li><li><a href="https://www.dwrcymru.com/en/help-advice/drinking-water-quality/water-hardness" rel="noopener">Dwr Cymru Welsh Water</a> — Most of Wales, Herefordshire, and parts of Deeside &amp; Cheshire</li><li><a href="https://www.niwater.com/about-your-water/drinking-water/water-quality-results" rel="noopener">NI Water</a> — Northern Ireland</li><li><a href="https://www.unitedutilities.com/help-and-support/your-water-supply/your-water/about-your-water/water-hardness/" rel="noopener">United Utilities</a> — North West England (Cumbria, Lancashire, Greater Manchester, Merseyside, Cheshire)</li><li><a href="https://www.nwl.co.uk/help-and-support/water/water-quality/" rel="noopener">Northumbrian Water</a> — North East England</li><li><a href="https://www.yorkshirewater.com/your-water/water-hardness/" rel="noopener">Yorkshire Water</a> — Yorkshire &amp; Humber</li><li><a href="https://www.stwater.co.uk/my-supply/water-quality/check-my-water-quality/" rel="noopener">Severn Trent Water</a> — Midlands &amp; Mid-Wales border</li><li><a href="https://www.southwestwater.co.uk/household/your-services/your-water/water-quality" rel="noopener">South West Water</a> — Devon, Cornwall, and parts of Dorset &amp; Somerset</li><li><a href="https://www.wessexwater.co.uk/your-water/water-quality" rel="noopener">Wessex Water</a> — Bristol, Bath, Somerset, Dorset, Wiltshire</li><li><a href="https://www.thameswater.co.uk/help/water-and-waste-help/water-quality/check-your-water-quality" rel="noopener">Thames Water</a> — Greater London &amp; Thames Valley</li><li><a href="https://www.anglianwater.co.uk/help-and-advice/drinking-water-advice/hard-water" rel="noopener">Anglian Water</a> — East of England (Norfolk, Suffolk, Essex, Cambridgeshire, Lincolnshire, Northamptonshire)</li><li><a href="https://www.southernwater.co.uk/help-and-support/hard-water-checker-and-full-water-quality-report/" rel="noopener">Southern Water</a> — Kent, Sussex, Hampshire, Isle of Wight</li><li><a href="https://www.southeastwater.co.uk/help/water-supply/water-hardness/" rel="noopener">South East Water</a> — Parts of Kent, Sussex, Surrey, Hampshire, Berkshire</li><li><a href="https://www.affinitywater.co.uk/water-quality" rel="noopener">Affinity Water</a> — Hertfordshire, Bedfordshire, Buckinghamshire, Surrey, parts of North/West London &amp; Kent</li></ul>
+  </section>
+
+  <footer>
+    <p><strong>Publisher:</strong> <a href="https://tropicalfishco.co.uk/" rel="noopener">Tropical Fish Co Ltd</a> (Companies House 17470687) — online-only UK freshwater tropical fish, shrimp, and snail retailer delivering to eligible UK postcodes via a licensed live-animal courier with a <a href="https://tropicalfishco.co.uk/delivery" rel="noopener">live arrival guarantee</a>. Registered office: 128 City Road, London, EC1V 2NX (post-only; no walk-in shop or customer collection). Contact: hello@tropicalfishco.co.uk · +44 7414 129920.</p>
+    <p><strong>Licence:</strong> MIT License · Source files &amp; Python validator at <a href="https://github.com/RezaRazm/uk-freshwater-fish-compatibility-data" rel="noopener">github.com/RezaRazm/uk-freshwater-fish-compatibility-data</a>.</p>
+  </footer>
+</main>
+<script>
+(() => {
+  const dgh = document.getElementById('dgh');
+  const litres = document.getElementById('litres');
+  const temp = document.getElementById('temp');
+  const rows = Array.from(document.querySelectorAll('#sp-table tbody tr'));
+  const count = document.getElementById('count');
+  function apply() {
+    const g = parseFloat(dgh.value);
+    const l = parseFloat(litres.value);
+    const t = temp.value;
+    let shown = 0;
+    for (const r of rows) {
+      const okG = isNaN(g) || (g >= parseFloat(r.dataset.dghMin) && g <= parseFloat(r.dataset.dghMax));
+      const okL = isNaN(l) || l >= parseFloat(r.dataset.tank);
+      const okT = !t || r.dataset.temp === t;
+      const ok = okG && okL && okT;
+      r.classList.toggle('hidden', !ok);
+      if (ok) shown++;
+    }
+    count.textContent = `Showing ${shown} of ${rows.length} species`;
+  }
+  [dgh, litres, temp].forEach(el => el.addEventListener('input', apply));
+})();
+</script>
+</body>
+</html>
